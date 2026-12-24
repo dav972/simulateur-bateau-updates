@@ -1,8 +1,8 @@
 {
- "code": 5,
- "version": "0.6.5",
- "notes": "Toute la Martinique et 18 ports, bateaux 23, 30 et 38 pieds avec 1 à 3 moteurs, dégâts définitifs, montée sur la plage, vagues de 3 m, vrai freinage au point mort, nuit plus sombre, nouveau logo.",
- "fichier": "simulateur-bateau-0.6.5.apk",
- "taille": 61375804,
- "sha256": "4f60ea6295b507458fe8535a39852ae90b40a4d5b563bcaf79862ea10f481e51"
+ "code": 6,
+ "version": "0.6.6",
+ "notes": "Vraies profondeurs de la Martinique (Shom), vraies cayes, chenaux du Marin et du François refaits, toit à 4 barres seulement pour dégager la vue.",
+ "fichier": "simulateur-bateau-0.6.6.apk",
+ "taille": 63161660,
+ "sha256": "b04a878f318ffa8067a20f7f39bf0cb3a555f9c301c7528d374d85627912bf51"
 }
