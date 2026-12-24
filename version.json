@@ -1,8 +1,8 @@
 {
- "code": 7,
- "version": "0.6.7",
- "notes": "GPS qui trace la route et guide, limite des 300 m sur la carte, vrais quais, station essence et réparation dans chaque port, jet d'eau des hélices, clapot sur la houle, cayes qui brisent, trim, réglage Ultra, plantage du réglage Beau corrigé",
- "fichier": "simulateur-bateau-0.6.7.apk",
- "taille": 63249389,
- "sha256": "3fa6d7a30228c02e46d01f286c7cdb8ce41aadf107f2144bb3eaea697606087d"
+ "code": 8,
+ "version": "0.6.8",
+ "notes": "Beaucoup plus fluide : eau allégée et finesse de l'image qui s'ajuste toute seule. Trim lent jusqu'à 20°, puis relevage rapide jusqu'à 68°, même en navigation. Compteur d'images par seconde dans les réglages.",
+ "fichier": "simulateur-bateau-0.6.8.apk",
+ "taille": 63249623,
+ "sha256": "87e8b450bc688289264e2819543758a10c71a583f3179489cfe9dfb8e9ae221a"
 }
