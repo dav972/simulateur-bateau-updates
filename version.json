@@ -1,8 +1,8 @@
 {
- "code": 8,
- "version": "0.6.8",
- "notes": "Beaucoup plus fluide : eau allégée et finesse de l'image qui s'ajuste toute seule. Trim lent jusqu'à 20°, puis relevage rapide jusqu'à 68°, même en navigation. Compteur d'images par seconde dans les réglages.",
- "fichier": "simulateur-bateau-0.6.8.apk",
- "taille": 63249623,
- "sha256": "87e8b450bc688289264e2819543758a10c71a583f3179489cfe9dfb8e9ae221a"
+ "code": 9,
+ "version": "0.6.9",
+ "notes": "Téléchargement des mises à jour plus solide (reprend après une coupure). Comprend la 0.6.8 : jeu plus fluide, trim lent puis rapide.",
+ "fichier": "simulateur-bateau-0.6.9.apk",
+ "taille": 63253719,
+ "sha256": "6e92e49dc17c61802382710a42dc523602a571f9d26c7f7714d1da5be3becb26"
 }
