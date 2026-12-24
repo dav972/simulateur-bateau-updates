@@ -1,8 +1,8 @@
 {
- "code": 6,
- "version": "0.6.6",
- "notes": "Vraies profondeurs de la Martinique (Shom), vraies cayes, chenaux du Marin et du François refaits, toit à 4 barres seulement pour dégager la vue.",
- "fichier": "simulateur-bateau-0.6.6.apk",
- "taille": 63161660,
- "sha256": "b04a878f318ffa8067a20f7f39bf0cb3a555f9c301c7528d374d85627912bf51"
+ "code": 7,
+ "version": "0.6.7",
+ "notes": "GPS qui trace la route et guide, limite des 300 m sur la carte, vrais quais, station essence et réparation dans chaque port, jet d'eau des hélices, clapot sur la houle, cayes qui brisent, trim, réglage Ultra, plantage du réglage Beau corrigé",
+ "fichier": "simulateur-bateau-0.6.7.apk",
+ "taille": 63249389,
+ "sha256": "3fa6d7a30228c02e46d01f286c7cdb8ce41aadf107f2144bb3eaea697606087d"
 }
