@@ -1,8 +1,8 @@
 {
- "code": 702,
- "version": "0.7.2",
- "notes": "Nouveaux bateaux à console centrale, jet du moteur plus épais, ombre complète",
- "fichier": "cap-martinique-unity-0.7.2.apk",
- "taille": 66160450,
- "sha256": "38046f8c7b0e6b6225b6fe781221fa3d57a058e763d496147f4597632b3295f2"
+ "code": 703,
+ "version": "0.7.3",
+ "notes": "Vagues courtes et raides, réglage de la pente, embase cassée visible sur le moteur",
+ "fichier": "cap-martinique-unity-0.7.3.apk",
+ "taille": 66192878,
+ "sha256": "ef2db522a9c48ac7ad4b6e60c3a1369fede6914baf9ae39e8ef9125d18342755"
 }
