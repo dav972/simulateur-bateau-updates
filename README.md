@@ -1,5 +1,5 @@
-# Simulateur Bateau Martinique
+# Simulateur Cap Martinique
 
 VALENTIN'S APP
 
-Fichiers de mise à jour lus par l'application. Dernière version : 0.5.4
+Fichiers de mise à jour lus par l'application. Dernière version : 0.6.5
