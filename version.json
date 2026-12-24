@@ -1,8 +1,8 @@
 {
- "code": 9,
- "version": "0.6.9",
- "notes": "Téléchargement des mises à jour plus solide (reprend après une coupure). Comprend la 0.6.8 : jeu plus fluide, trim lent puis rapide.",
- "fichier": "simulateur-bateau-0.6.9.apk",
- "taille": 63253719,
- "sha256": "6e92e49dc17c61802382710a42dc523602a571f9d26c7f7714d1da5be3becb26"
+ "code": 10,
+ "version": "0.6.10",
+ "notes": "Navigation plus fluide : tableau de bord, embruns, trafic et bouées allégés. Nouveau : Test de vitesse dans Réglages.",
+ "fichier": "simulateur-bateau-0.6.10.apk",
+ "taille": 63258103,
+ "sha256": "4b054876505d0cd5d7f387cf8eb3ff4deffd8bf2c4730a0f3bdd9287ee67c9cb"
 }
