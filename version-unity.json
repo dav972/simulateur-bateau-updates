@@ -1,8 +1,8 @@
 {
- "code": 1120,
- "version": "0.11.2",
- "notes": "Dérive calculée par le jeu : courant de marée, vent et vagues. Le bateau suit l'eau à l'arrêt, et la vitesse GPS ne saute plus avec les vagues.",
- "fichier": "cap-martinique-unity-0.11.2.apk",
- "taille": 86309192,
- "sha256": "9abf9a23b41b223f271b4fce1fcde29a3a8bfbe565001ab4caa4a1f257c0c656"
+ "code": 1200,
+ "version": "0.12.0",
+ "notes": "Abri selon le vent : une baie est calme ou agitée selon d'où il souffle. Les vagues lèvent sur les cayes et contournent les pointes. Courant dans les passes, affiché sur la carte. Écume plus fine.",
+ "fichier": "cap-martinique-unity-0.12.0.apk",
+ "taille": 86353840,
+ "sha256": "d4d12335cab8b66bb80a9a6271f690bb1c2f1a2de19e656885034a91ce189617"
 }
