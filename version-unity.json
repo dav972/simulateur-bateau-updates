@@ -1,8 +1,8 @@
 {
- "code": 1110,
- "version": "0.11.1",
- "notes": "La mer avance enfin dans le sens du vent : rides, vagues et écume vont ensemble. Eau refaite d'après la vidéo de référence, crêtes courtes et pointues.",
- "fichier": "cap-martinique-unity-0.11.1.apk",
- "taille": 86304704,
- "sha256": "f79fe2478a9323309d8286567c800f5db05647d30c16da877eb231558f1c0a7f"
+ "code": 1120,
+ "version": "0.11.2",
+ "notes": "Dérive calculée par le jeu : courant de marée, vent et vagues. Le bateau suit l'eau à l'arrêt, et la vitesse GPS ne saute plus avec les vagues.",
+ "fichier": "cap-martinique-unity-0.11.2.apk",
+ "taille": 86309192,
+ "sha256": "9abf9a23b41b223f271b4fce1fcde29a3a8bfbe565001ab4caa4a1f257c0c656"
 }
