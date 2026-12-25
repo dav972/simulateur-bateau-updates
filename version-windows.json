@@ -1,8 +1,8 @@
 {
- "code": 1700,
- "version": "0.17.0",
+ "code": 1701,
+ "version": "0.17.1",
  "notes": "Multijoueur en ligne : crée une partie, envoie ton code de 6 lettres, et jouez ensemble par internet, jusqu'à 6 bateaux, avec les téléphones aussi.",
- "fichier": "windows/index-0.17.0.bin",
- "taille": 118799203,
- "sha256": "d82af3e50202d12feacdc8930bad3ef585650c1757d89b08d261b0c88caff15c"
+ "fichier": "windows/index-0.17.1.bin",
+ "taille": 118798620,
+ "sha256": "44067634169d45b9918ff2b6908e94203c303860b3abd10daed22408b19254c5"
 }
