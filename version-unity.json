@@ -1,8 +1,8 @@
 {
- "code": 1000,
- "version": "0.10.0",
- "notes": "École en 3D avec 18 ateliers et un moniteur, Revoir ma manœuvre, carrière, port d'attache et espace moniteur. Mangrove de Trou Cochon, mer plus verte, vagues irrégulières. Carte avec lignes et chiffres de profondeur, marées. Remorquage jusqu'à la station, petites séquences au port, vitesse sur le voilier, écran de chargement.",
- "fichier": "cap-martinique-unity-0.10.0.apk",
- "taille": 87230792,
- "sha256": "45cc35197265d11cc0fea7b2d94c86d2f6f889a5d3d024efbb15f6eb0262ac37"
+ "code": 1010,
+ "version": "0.10.1",
+ "notes": "Rappel du défi et des missions : touche le cadre du haut, ou Pause. 3,60 m d'eau à la station de tous les ports. Bateau rangé le long du quai après le plein, la réparation ou un remorquage. École en 3D avec 18 ateliers, carrière, mangrove de Trou Cochon, profondeurs et marées sur la carte.",
+ "fichier": "cap-martinique-unity-0.10.1.apk",
+ "taille": 86104800,
+ "sha256": "e0dae924fa3dbfd5c604901571d32b176bf57b440618174aeb6917a0aa1e3a97"
 }
