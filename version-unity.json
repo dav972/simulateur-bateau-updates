@@ -1,8 +1,8 @@
 {
- "code": 801,
- "version": "0.8.1",
- "notes": "Écran épuré : la vitesse, le but et trois boutons, le reste seulement quand il sert. Une seule manette. Départ aléatoire en navigation libre",
- "fichier": "cap-martinique-unity-0.8.1.apk",
- "taille": 66991817,
- "sha256": "30291cd1b73567b2a98258ef1dbbb8b32b07c8f7c385feae04c6e75cdf685e93"
+ "code": 802,
+ "version": "0.8.2",
+ "notes": "Les livraisons se valident à la station ou amarré au ponton, la flèche reste jusqu'au bout. Compte-tours lisibles sur la console. Boutons du bas comme avant. Écran épuré et départ aléatoire",
+ "fichier": "cap-martinique-unity-0.8.2.apk",
+ "taille": 66995017,
+ "sha256": "51e856dd3951d68db3f548911ea691a0f74f4b14dfb9943699ce944cee4193e9"
 }
