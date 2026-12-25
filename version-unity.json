@@ -1,8 +1,8 @@
 {
- "code": 1310,
- "version": "0.13.1",
- "notes": "Tirant d'eau calculé pour de vrai : poids de la coque, des moteurs, de l'essence, des passagers, des colis et de l'eau embarquée, d'après la forme de chaque carène · 38 pieds : moteurs à la bonne hauteur",
- "fichier": "cap-martinique-unity-0.13.1.apk",
- "taille": 87069470,
- "sha256": "6f1821d115389cc4732b43b34f24aacbcba4536f99a51a31509cb679a31a65b0"
+ "code": 1400,
+ "version": "0.14.0",
+ "notes": "Vrais bâtiments : église des Anses-d'Arlet, église du Marin, Bourse et marché de Saint-Pierre, tour de la Pointe Simon · Maisons créoles détaillées, forêt dense, flamboyants, bananeraies, sable noir au nord · Baigneurs, oiseaux, pêcheurs qui relèvent leurs casiers, navettes à l'heure · Changer de téléphone sans perdre sa partie",
+ "fichier": "cap-martinique-unity-0.14.0.apk",
+ "taille": 88361164,
+ "sha256": "37efe2cb4aa4191cf4cdcb73f53df106c209ede5ce244c214d372177ef621559"
 }
