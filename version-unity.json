@@ -1,8 +1,8 @@
 {
- "code": 1700,
- "version": "0.17.0",
- "notes": "Multijoueur en ligne : crée une partie, envoie ton code de 6 lettres, et jouez ensemble par internet, jusqu'à 6 bateaux. Le mode même Wi-Fi reste là. Le jeu existe aussi sur Windows, et tout le monde joue ensemble.",
- "fichier": "cap-martinique-unity-0.17.0.apk",
- "taille": 85844928,
- "sha256": "d9759fdc98a9c391be1a79a6b0bcb4c6ab6d881de1b8b52f2f1508bcfab59a38"
+ "code": 1800,
+ "version": "0.18.0",
+ "notes": "Multijoueur : fais-toi tracter par un autre joueur, ou tracte-le. Touche MESSAGE puis « Tracte-moi » : il reçoit la demande, le GPS le guide jusqu'à toi, et il te passe la remorque.",
+ "fichier": "cap-martinique-unity-0.18.0.apk",
+ "taille": 85754248,
+ "sha256": "ab2cb158ee20593f67ebeb7181ddede4e6903ea4d2e76865572dbe425fc0c2b5"
 }
