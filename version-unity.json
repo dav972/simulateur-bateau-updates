@@ -1,8 +1,8 @@
 {
- "code": 803,
- "version": "0.8.3",
- "notes": "Boutons, manettes et volant comme avant. Plus de ronds vitesse et tours : ils se lisent sur la console. Heure, fond, vent et essence rangés à gauche. Photo des dauphins corrigée",
- "fichier": "cap-martinique-unity-0.8.3.apk",
- "taille": 66996581,
- "sha256": "801130bcd85f20dc666079c636c191ccc35f36a43762d53dc0f8e6b6910dc2fe"
+ "code": 900,
+ "version": "0.9.0",
+ "notes": "Un voilier avec voiles et moteur, un semi-rigide et une saintoise. 40 missions, défi du jour, première sortie guidée, badges et carnet de bord. Les baleines passent au large. Mise à jour directe depuis l'accueil",
+ "fichier": "cap-martinique-unity-0.9.0.apk",
+ "taille": 67849698,
+ "sha256": "c39a924660cc0c4684c56b285e86c8f1c765d8b06e5c1af41009e4d1dfae3d68"
 }
