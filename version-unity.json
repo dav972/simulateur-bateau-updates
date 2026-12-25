@@ -1,8 +1,8 @@
 {
- "code": 704,
- "version": "0.7.4",
- "notes": "Le bateau décolle et tape plus fort, bruit d'hélice hors de l'eau, naufrage corrigé",
- "fichier": "cap-martinique-unity-0.7.4.apk",
- "taille": 66234055,
- "sha256": "4f1634998bc2ba32c55613c75794b219897b87f701a361171010baefe4e99181"
+ "code": 705,
+ "version": "0.7.5",
+ "notes": "La vraie Martinique : relief et fonds mesurés Litto3D (IGN / Shom), vraies cayes et passes",
+ "fichier": "cap-martinique-unity-0.7.5.apk",
+ "taille": 64423043,
+ "sha256": "626abc8752acb22e0a3a1d2a3bd2ce86a051a50cd4f784491cf65a431126903e"
 }
