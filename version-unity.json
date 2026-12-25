@@ -1,8 +1,8 @@
 {
- "code": 1300,
- "version": "0.13.0",
- "notes": "4 niveaux d'image (Bas, Médium, Élevé, Ultra) avec un Ultra plus fin · Bateaux plus détaillés, équipage qui bouge · Personnaliser : nom, bandes, sellerie, équipements · Multijoueur : messages, courses, remorquage · Course de la semaine · Sorties où tu décides · Moteurs des autres bateaux",
- "fichier": "cap-martinique-unity-0.13.0.apk",
- "taille": 87070238,
- "sha256": "9baac3ecdc800a36c3d5d7b790c9e2767ede195c9e9ae1ac7e06ed5a16594f79"
+ "code": 1310,
+ "version": "0.13.1",
+ "notes": "Tirant d'eau calculé pour de vrai : poids de la coque, des moteurs, de l'essence, des passagers, des colis et de l'eau embarquée, d'après la forme de chaque carène · 38 pieds : moteurs à la bonne hauteur",
+ "fichier": "cap-martinique-unity-0.13.1.apk",
+ "taille": 87069470,
+ "sha256": "6f1821d115389cc4732b43b34f24aacbcba4536f99a51a31509cb679a31a65b0"
 }
