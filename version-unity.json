@@ -1,8 +1,8 @@
 {
- "code": 1020,
- "version": "0.10.2",
- "notes": "Lancé et trimé, le bateau passe dans moins d'un mètre d'eau. Embase cassée : le moteur démarre et s'emballe sans pousser. Quand tu réduis sur une vague, le bateau redescend en douceur. Le fond ne se voit plus derrière le tableau arrière, et l'écume reste derrière la vague.",
- "fichier": "cap-martinique-unity-0.10.2.apk",
- "taille": 86110784,
- "sha256": "a751fcbc6644dd34ea59d7315eaf533a99eb497685aa57e7bf4d78a0dcf28997"
+ "code": 1100,
+ "version": "0.11.0",
+ "notes": "Multijoueur en Wi-Fi depuis la page d'accueil, jusqu'à 6 bateaux. Départ du quai en vraie manœuvre, sans poussée. Plus d'arbres devant les stations.",
+ "fichier": "cap-martinique-unity-0.11.0.apk",
+ "taille": 86253356,
+ "sha256": "9e71261b56a6b96ecdeb2e70403811cbf2be4a2386e9b0eddfb8d0d0a08080d8"
 }
