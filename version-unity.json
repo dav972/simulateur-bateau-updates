@@ -1,8 +1,8 @@
 {
- "code": 705,
- "version": "0.7.5",
- "notes": "La vraie Martinique : relief et fonds mesurés Litto3D (IGN / Shom), vraies cayes et passes",
- "fichier": "cap-martinique-unity-0.7.5.apk",
- "taille": 64423043,
- "sha256": "626abc8752acb22e0a3a1d2a3bd2ce86a051a50cd4f784491cf65a431126903e"
+ "code": 800,
+ "version": "0.8.0",
+ "notes": "Boulots, pêche, courses, lieux et photos, imprévus en mer, bateau-école avec examen blanc, équipage à bord, villes et végétation plus denses, écran allégé",
+ "fichier": "cap-martinique-unity-0.8.0.apk",
+ "taille": 66991373,
+ "sha256": "c63d5dfff42614139994bdfdc0875fbd5aa21f6a138753167675ebdbf805adfd"
 }
