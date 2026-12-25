@@ -1,8 +1,8 @@
 {
- "code": 1010,
- "version": "0.10.1",
- "notes": "Rappel du défi et des missions : touche le cadre du haut, ou Pause. 3,60 m d'eau à la station de tous les ports. Bateau rangé le long du quai après le plein, la réparation ou un remorquage. École en 3D avec 18 ateliers, carrière, mangrove de Trou Cochon, profondeurs et marées sur la carte.",
- "fichier": "cap-martinique-unity-0.10.1.apk",
- "taille": 86104800,
- "sha256": "e0dae924fa3dbfd5c604901571d32b176bf57b440618174aeb6917a0aa1e3a97"
+ "code": 1020,
+ "version": "0.10.2",
+ "notes": "Lancé et trimé, le bateau passe dans moins d'un mètre d'eau. Embase cassée : le moteur démarre et s'emballe sans pousser. Quand tu réduis sur une vague, le bateau redescend en douceur. Le fond ne se voit plus derrière le tableau arrière, et l'écume reste derrière la vague.",
+ "fichier": "cap-martinique-unity-0.10.2.apk",
+ "taille": 86110784,
+ "sha256": "a751fcbc6644dd34ea59d7315eaf533a99eb497685aa57e7bf4d78a0dcf28997"
 }
