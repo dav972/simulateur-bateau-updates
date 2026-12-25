@@ -1,8 +1,8 @@
 {
- "code": 802,
- "version": "0.8.2",
- "notes": "Les livraisons se valident à la station ou amarré au ponton, la flèche reste jusqu'au bout. Compte-tours lisibles sur la console. Boutons du bas comme avant. Écran épuré et départ aléatoire",
- "fichier": "cap-martinique-unity-0.8.2.apk",
- "taille": 66995017,
- "sha256": "51e856dd3951d68db3f548911ea691a0f74f4b14dfb9943699ce944cee4193e9"
+ "code": 803,
+ "version": "0.8.3",
+ "notes": "Boutons, manettes et volant comme avant. Plus de ronds vitesse et tours : ils se lisent sur la console. Heure, fond, vent et essence rangés à gauche. Photo des dauphins corrigée",
+ "fichier": "cap-martinique-unity-0.8.3.apk",
+ "taille": 66996581,
+ "sha256": "801130bcd85f20dc666079c636c191ccc35f36a43762d53dc0f8e6b6910dc2fe"
 }
