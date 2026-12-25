@@ -1,8 +1,8 @@
 {
- "code": 1601,
- "version": "0.16.1",
- "notes": "L'essence et les réparations sont payantes partout, à la station comme au ponton. 1,90 € le litre, 0,90 € détaxé dès Pêcheur niveau 3. L'argent se gagne avec les boulots et la pêche, même sans port d'attache. L'essence reste dans le réservoir d'une sortie à l'autre.",
- "fichier": "cap-martinique-unity-0.16.1.apk",
- "taille": 85706268,
- "sha256": "710b89b362d31e534a657ca5cbc0e25b04758df2b954bebc98648a4d8a1d5a37"
+ "code": 1700,
+ "version": "0.17.0",
+ "notes": "Multijoueur en ligne : crée une partie, envoie ton code de 6 lettres, et jouez ensemble par internet, jusqu'à 6 bateaux. Le mode même Wi-Fi reste là. Le jeu existe aussi sur Windows, et tout le monde joue ensemble.",
+ "fichier": "cap-martinique-unity-0.17.0.apk",
+ "taille": 85844928,
+ "sha256": "d9759fdc98a9c391be1a79a6b0bcb4c6ab6d881de1b8b52f2f1508bcfab59a38"
 }
