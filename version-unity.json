@@ -1,8 +1,8 @@
 {
- "code": 1600,
- "version": "0.16.0",
- "notes": "Tous les ports refaits d'après la réalité : 23 ports, dont Grand-Rivière dans son vrai bassin, Case-Pilote, Le Vauclin, Le François, Le Marin, Pointe du Bout. Nouveaux : Cosmy, Bellefontaine, Petite Anse, bourg des Trois-Îlets. Navigation libre : ta sortie est gardée, reprends-la avec Continuer.",
- "fichier": "cap-martinique-unity-0.16.0.apk",
- "taille": 85705064,
- "sha256": "3988f4f330ad50864c69aae858b631cabd757030fc27c55e4e7474de6dda2cc3"
+ "code": 1601,
+ "version": "0.16.1",
+ "notes": "L'essence et les réparations sont payantes partout, à la station comme au ponton. 1,90 € le litre, 0,90 € détaxé dès Pêcheur niveau 3. L'argent se gagne avec les boulots et la pêche, même sans port d'attache. L'essence reste dans le réservoir d'une sortie à l'autre.",
+ "fichier": "cap-martinique-unity-0.16.1.apk",
+ "taille": 85706268,
+ "sha256": "710b89b362d31e534a657ca5cbc0e25b04758df2b954bebc98648a4d8a1d5a37"
 }
