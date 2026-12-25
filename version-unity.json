@@ -1,8 +1,8 @@
 {
- "code": 1410,
- "version": "0.14.1",
- "notes": "Pavillon au choix : 21 drapeaux, la Martinique en premier, sur une vraie toile qui flotte au vent (Bateau, Personnaliser, Pavillon)",
- "fichier": "cap-martinique-unity-0.14.1.apk",
- "taille": 88453506,
- "sha256": "6cd2b4544987d2f788ff4cfc2395920abbfb589ed3e99733133aee8732110d24"
+ "code": 1420,
+ "version": "0.14.2",
+ "notes": "Qualités Bas et Médium beaucoup plus légères, pour les tablettes et les petits appareils : bateaux, balises, arbres et relief lointains simplifiés, distances d'affichage réduites. Élevé et Ultra gardent toute leur qualité.",
+ "fichier": "cap-martinique-unity-0.14.2.apk",
+ "taille": 90660978,
+ "sha256": "fd52605cd0fe6191d64ddb7d7f4a7465c49aa1e4486d089e9d92f3b5472e3fb7"
 }
