@@ -1,8 +1,8 @@
 {
- "code": 1200,
- "version": "0.12.0",
- "notes": "Abri selon le vent : une baie est calme ou agitée selon d'où il souffle. Les vagues lèvent sur les cayes et contournent les pointes. Courant dans les passes, affiché sur la carte. Écume plus fine.",
- "fichier": "cap-martinique-unity-0.12.0.apk",
- "taille": 86353840,
- "sha256": "d4d12335cab8b66bb80a9a6271f690bb1c2f1a2de19e656885034a91ce189617"
+ "code": 1300,
+ "version": "0.13.0",
+ "notes": "4 niveaux d'image (Bas, Médium, Élevé, Ultra) avec un Ultra plus fin · Bateaux plus détaillés, équipage qui bouge · Personnaliser : nom, bandes, sellerie, équipements · Multijoueur : messages, courses, remorquage · Course de la semaine · Sorties où tu décides · Moteurs des autres bateaux",
+ "fichier": "cap-martinique-unity-0.13.0.apk",
+ "taille": 87070238,
+ "sha256": "9baac3ecdc800a36c3d5d7b790c9e2767ede195c9e9ae1ac7e06ed5a16594f79"
 }
