@@ -1,8 +1,8 @@
 {
- "code": 1500,
- "version": "0.15.0",
- "notes": "Tutoriel : la première fois, chaque commande de l'écran est expliquée. Tu commences avec le semi-rigide et le voilier ; les autres bateaux et moteurs se débloquent avec tes étoiles, même en navigation libre. 15 niveaux de capitaine et 20 nouvelles missions en semi-rigide. Qualités Bas et Médium plus légères pour les tablettes.",
- "fichier": "cap-martinique-unity-0.15.0.apk",
- "taille": 85666866,
- "sha256": "61718864a9b97aa6abea675e3d8615a5255113c309dddf4d6846e14cd1dd8eef"
+ "code": 1600,
+ "version": "0.16.0",
+ "notes": "Tous les ports refaits d'après la réalité : 23 ports, dont Grand-Rivière dans son vrai bassin, Case-Pilote, Le Vauclin, Le François, Le Marin, Pointe du Bout. Nouveaux : Cosmy, Bellefontaine, Petite Anse, bourg des Trois-Îlets. Navigation libre : ta sortie est gardée, reprends-la avec Continuer.",
+ "fichier": "cap-martinique-unity-0.16.0.apk",
+ "taille": 85705064,
+ "sha256": "3988f4f330ad50864c69aae858b631cabd757030fc27c55e4e7474de6dda2cc3"
 }
