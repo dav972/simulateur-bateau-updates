@@ -1,8 +1,8 @@
 {
- "code": 1400,
- "version": "0.14.0",
- "notes": "Vrais bâtiments : église des Anses-d'Arlet, église du Marin, Bourse et marché de Saint-Pierre, tour de la Pointe Simon · Maisons créoles détaillées, forêt dense, flamboyants, bananeraies, sable noir au nord · Baigneurs, oiseaux, pêcheurs qui relèvent leurs casiers, navettes à l'heure · Changer de téléphone sans perdre sa partie",
- "fichier": "cap-martinique-unity-0.14.0.apk",
- "taille": 88361164,
- "sha256": "37efe2cb4aa4191cf4cdcb73f53df106c209ede5ce244c214d372177ef621559"
+ "code": 1410,
+ "version": "0.14.1",
+ "notes": "Pavillon au choix : 21 drapeaux, la Martinique en premier, sur une vraie toile qui flotte au vent (Bateau, Personnaliser, Pavillon)",
+ "fichier": "cap-martinique-unity-0.14.1.apk",
+ "taille": 88453506,
+ "sha256": "6cd2b4544987d2f788ff4cfc2395920abbfb589ed3e99733133aee8732110d24"
 }
