@@ -1,8 +1,8 @@
 {
- "code": 1701,
- "version": "0.17.1",
- "notes": "Multijoueur en ligne : crée une partie, envoie ton code de 6 lettres, et jouez ensemble par internet, jusqu'à 6 bateaux, avec les téléphones aussi.",
- "fichier": "windows/index-0.17.1.bin",
- "taille": 118798620,
- "sha256": "44067634169d45b9918ff2b6908e94203c303860b3abd10daed22408b19254c5"
+ "code": 1800,
+ "version": "0.18.0",
+ "notes": "Clavier et souris complets : ZQSD, molette, clic droit, et la lettre de chaque commande sur son bouton. En multijoueur, fais-toi tracter par un autre joueur ou tracte-le.",
+ "fichier": "windows/index-0.18.0.bin",
+ "taille": 118804111,
+ "sha256": "cb6021990d63d06b7e47206257dce3a17c06e569d95dd3cb83adedfec705c7ed"
 }
