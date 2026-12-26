@@ -1,8 +1,8 @@
 {
- "code": 1902,
- "version": "0.19.2",
- "notes": "Multijoueur public : port de départ, heure, météo, vent et vagues au hasard à chaque partie. À faire : les gains de chaque boulot et le prix des poissons sont affichés.",
- "fichier": "windows/index-0.19.2.bin",
- "taille": 118820227,
- "sha256": "59794312f8ab3ab06a6e4689dd8934af4cb83385bf51fc44af2c902fdeb51953"
+ "code": 1903,
+ "version": "0.19.3",
+ "notes": "Ancre : MONTER et DESCENDRE, tu mets autant de chaîne que tu veux, jusqu'à 100 m. Nouveaux sons : la mer, les vagues qui passent, le ressac près des côtes et l'eau sur la coque selon ta vitesse.",
+ "fichier": "windows/index-0.19.3.bin",
+ "taille": 120895871,
+ "sha256": "a4b987ed6a89b8e9f20c3a84b92bd248e3d3b7a69640d5e201bfb74bfe0d1fa3"
 }
