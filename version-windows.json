@@ -1,8 +1,8 @@
 {
- "code": 1801,
- "version": "0.18.1",
- "notes": "Semi-rigide et saintoise : l'avant est fermé, on ne voit plus l'eau à travers. Clavier : règle la sensibilité du volant et des gaz dans Réglages, Commandes.",
- "fichier": "windows/index-0.18.1.bin",
- "taille": 118812199,
- "sha256": "b8470e82edcd50d8b9dcd30da3b7a5713926e350bc73eafd1f8c6b4b367f13e5"
+ "code": 1900,
+ "version": "0.19.0",
+ "notes": "Multijoueur public : touche Jouer et tu te retrouves avec les autres, sans code. Et sur l'accueil, « J'ai un code » pour ajouter de l'argent ou débloquer tes bateaux.",
+ "fichier": "windows/index-0.19.0.bin",
+ "taille": 118820744,
+ "sha256": "2921957a94b4348abc600f8acff72160c16574f6c1552556d12b641f1a967a42"
 }
