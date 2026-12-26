@@ -1,8 +1,8 @@
 {
- "code": 1908,
- "version": "0.19.8",
- "notes": "Remorquage : la corde tire sur les deux bateaux selon leur poids, l'eau à bord et leurs moteurs, en avant comme en arrière. Argent entre joueurs. Formation pêcheur pour l'essence détaxée, prix au litre dans les ports. Test de vitesse dans Réglages.",
- "fichier": "cap-martinique-unity-0.19.8.apk",
- "taille": 87937110,
- "sha256": "ed8a1cd3d9142e4a3b88c4fa83bea8834eaa4244b82ee01da94e72c1cd30d4e2"
+ "code": 2000,
+ "version": "0.20.0",
+ "notes": "Toute la côte de la Martinique en vrai : 235 000 bâtiments, vraies couleurs, quais et pontons à leur place. Port de départ au choix, aussi en ligne. Ton pseudo, en haut à droite. Amendes si une vedette te prend sur le fait. Manette et touches au choix sur ordinateur. Volant : sensibilité réglable. Homme à la mer corrigé, et plus de blocages en navigation.",
+ "fichier": "cap-martinique-unity-0.20.0.apk",
+ "taille": 103585118,
+ "sha256": "6259582e258f89604ce7c6890cd7fe48784de8740d889b3462784a36b0f2f6d7"
 }
