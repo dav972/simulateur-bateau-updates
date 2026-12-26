@@ -1,8 +1,8 @@
 {
- "code": 1906,
- "version": "0.19.6",
- "notes": "La lune : la vraie phase du jour, à sa vraie place dans le ciel. Elle éclaire la mer et la côte et se reflète sur l'eau pour te guider la nuit.",
- "fichier": "cap-martinique-unity-0.19.6.apk",
- "taille": 87895866,
- "sha256": "bf23aeba8783c8468d34af175538485794de785f1e7b0a8d985b7b94c80dbc3e"
+ "code": 1907,
+ "version": "0.19.7",
+ "notes": "Pontons éclairés la nuit : petits spots le long du bord, feux orange et bande jaune au bout. La lune éclaire et se reflète sur la mer. Le panneau de la station ne s'affiche qu'à l'arrêt.",
+ "fichier": "cap-martinique-unity-0.19.7.apk",
+ "taille": 87895966,
+ "sha256": "2af9f342b8665fbc3863c9124bc2232f20750be119e8d01333fc8145fe9f39b0"
 }
