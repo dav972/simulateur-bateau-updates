@@ -1,8 +1,8 @@
 {
- "code": 1903,
- "version": "0.19.3",
- "notes": "Ancre : MONTER et DESCENDRE, tu mets autant de chaîne que tu veux, jusqu'à 100 m. Nouveaux sons : la mer, les vagues qui passent, le ressac près des côtes et l'eau sur la coque selon ta vitesse.",
- "fichier": "windows/index-0.19.3.bin",
- "taille": 120895871,
- "sha256": "a4b987ed6a89b8e9f20c3a84b92bd248e3d3b7a69640d5e201bfb74bfe0d1fa3"
+ "code": 1904,
+ "version": "0.19.4",
+ "notes": "Au port, change de bateau (station ou ponton), en libre et en multijoueur. ANCRE : monter, descendre, jusqu'à 100 m de chaîne. Bruit de la mer, des vagues et de l'eau sur la coque selon la vitesse.",
+ "fichier": "windows/index-0.19.4.bin",
+ "taille": 120897858,
+ "sha256": "7cb4489d535d2dc2f3a07049eca0b7e84a3b0455571bfc0e3d6d9bf485c67d0e"
 }
