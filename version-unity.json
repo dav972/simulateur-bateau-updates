@@ -1,8 +1,8 @@
 {
- "code": 1903,
- "version": "0.19.3",
- "notes": "Ancre : MONTER et DESCENDRE, tu mets autant de chaîne que tu veux, jusqu'à 100 m. Nouveaux sons : la mer, les vagues qui passent, le ressac près des côtes et l'eau sur la coque selon ta vitesse.",
- "fichier": "cap-martinique-unity-0.19.3.apk",
- "taille": 87879402,
- "sha256": "25779ce6404973afd4c72f98661bc0aae6e09d88a17612a629a150fa9a79adc2"
+ "code": 1904,
+ "version": "0.19.4",
+ "notes": "Au port, change de bateau (station ou ponton), en libre et en multijoueur. ANCRE : monter, descendre, jusqu'à 100 m de chaîne. Bruit de la mer, des vagues et de l'eau sur la coque selon la vitesse.",
+ "fichier": "cap-martinique-unity-0.19.4.apk",
+ "taille": 87880406,
+ "sha256": "a338a3a00f330085d0d9ec1f70debd1f68d086c7de760a9ed1e4f04a27885f91"
 }
