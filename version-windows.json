@@ -1,8 +1,8 @@
 {
- "code": 1906,
- "version": "0.19.6",
- "notes": "La lune : la vraie phase du jour, à sa vraie place dans le ciel. Elle éclaire la mer et la côte et se reflète sur l'eau pour te guider la nuit.",
- "fichier": "windows/index-0.19.6.bin",
- "taille": 120904445,
- "sha256": "1a89f70c279a21ceca4170c52103bc2fd2d7bb114f7fd0b50dbcf3d92e7b2915"
+ "code": 1907,
+ "version": "0.19.7",
+ "notes": "Pontons éclairés la nuit : petits spots le long du bord, feux orange et bande jaune au bout. La lune éclaire et se reflète sur la mer. Le panneau de la station ne s'affiche qu'à l'arrêt.",
+ "fichier": "windows/index-0.19.7.bin",
+ "taille": 120903792,
+ "sha256": "8638e0c1d9022827fd1cee550cb0ef579f632586adabf1d0834554b2be209f56"
 }
