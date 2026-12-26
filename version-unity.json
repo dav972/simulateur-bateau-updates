@@ -1,8 +1,8 @@
 {
- "code": 1800,
- "version": "0.18.0",
- "notes": "Multijoueur : fais-toi tracter par un autre joueur, ou tracte-le. Touche MESSAGE puis « Tracte-moi » : il reçoit la demande, le GPS le guide jusqu'à toi, et il te passe la remorque.",
- "fichier": "cap-martinique-unity-0.18.0.apk",
- "taille": 85754248,
- "sha256": "ab2cb158ee20593f67ebeb7181ddede4e6903ea4d2e76865572dbe425fc0c2b5"
+ "code": 1801,
+ "version": "0.18.1",
+ "notes": "Semi-rigide et saintoise : l'avant est fermé, on ne voit plus l'eau à travers. En multijoueur, le nom des autres bateaux ne passe plus sur la carte ni sur MESSAGE.",
+ "fichier": "cap-martinique-unity-0.18.1.apk",
+ "taille": 85763696,
+ "sha256": "1f90d09e9f28fe54ee5fa4334db1181241cc954b383f41dc9f52ee8a35478344"
 }
