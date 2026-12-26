@@ -1,8 +1,8 @@
 {
- "code": 1905,
- "version": "0.19.5",
- "notes": "Brume refaite : brume de sable réaliste en sortie libre et en multijoueur, vraie brume épaisse dans les missions. Changer de bateau marche tout le long des quais et des pontons.",
- "fichier": "windows/index-0.19.5.bin",
- "taille": 120902578,
- "sha256": "717551a16f02c80e250674591123fda29f31be56a82b2d91ee2bffc7f8c920c6"
+ "code": 1906,
+ "version": "0.19.6",
+ "notes": "La lune : la vraie phase du jour, à sa vraie place dans le ciel. Elle éclaire la mer et la côte et se reflète sur l'eau pour te guider la nuit.",
+ "fichier": "windows/index-0.19.6.bin",
+ "taille": 120904445,
+ "sha256": "1a89f70c279a21ceca4170c52103bc2fd2d7bb114f7fd0b50dbcf3d92e7b2915"
 }
