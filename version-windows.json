@@ -1,8 +1,8 @@
 {
- "code": 1904,
- "version": "0.19.4",
- "notes": "Au port, change de bateau (station ou ponton), en libre et en multijoueur. ANCRE : monter, descendre, jusqu'à 100 m de chaîne. Bruit de la mer, des vagues et de l'eau sur la coque selon la vitesse.",
- "fichier": "windows/index-0.19.4.bin",
- "taille": 120897858,
- "sha256": "7cb4489d535d2dc2f3a07049eca0b7e84a3b0455571bfc0e3d6d9bf485c67d0e"
+ "code": 1905,
+ "version": "0.19.5",
+ "notes": "Brume refaite : brume de sable réaliste en sortie libre et en multijoueur, vraie brume épaisse dans les missions. Changer de bateau marche tout le long des quais et des pontons.",
+ "fichier": "windows/index-0.19.5.bin",
+ "taille": 120902578,
+ "sha256": "717551a16f02c80e250674591123fda29f31be56a82b2d91ee2bffc7f8c920c6"
 }
