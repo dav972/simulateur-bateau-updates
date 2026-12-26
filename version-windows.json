@@ -1,8 +1,8 @@
 {
- "code": 1901,
- "version": "0.19.1",
- "notes": "À faire : ce que rapporte chaque boulot et le prix au kilo de chaque poisson sont affichés.",
- "fichier": "windows/index-0.19.1.bin",
- "taille": 118820413,
- "sha256": "a491d2f55509310e5264b46cf4028cb5360fca8a5b9ff390f84c70cd7d0b1f57"
+ "code": 1902,
+ "version": "0.19.2",
+ "notes": "Multijoueur public : port de départ, heure, météo, vent et vagues au hasard à chaque partie. À faire : les gains de chaque boulot et le prix des poissons sont affichés.",
+ "fichier": "windows/index-0.19.2.bin",
+ "taille": 118820227,
+ "sha256": "59794312f8ab3ab06a6e4689dd8934af4cb83385bf51fc44af2c902fdeb51953"
 }
