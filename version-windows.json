@@ -1,8 +1,8 @@
 {
- "code": 1900,
- "version": "0.19.0",
- "notes": "Multijoueur public : touche Jouer et tu te retrouves avec les autres, sans code. Et sur l'accueil, « J'ai un code » pour ajouter de l'argent ou débloquer tes bateaux.",
- "fichier": "windows/index-0.19.0.bin",
- "taille": 118820744,
- "sha256": "2921957a94b4348abc600f8acff72160c16574f6c1552556d12b641f1a967a42"
+ "code": 1901,
+ "version": "0.19.1",
+ "notes": "À faire : ce que rapporte chaque boulot et le prix au kilo de chaque poisson sont affichés.",
+ "fichier": "windows/index-0.19.1.bin",
+ "taille": 118820413,
+ "sha256": "a491d2f55509310e5264b46cf4028cb5360fca8a5b9ff390f84c70cd7d0b1f57"
 }
