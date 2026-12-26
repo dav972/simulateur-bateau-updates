@@ -1,8 +1,8 @@
 {
- "code": 1905,
- "version": "0.19.5",
- "notes": "Brume refaite : brume de sable réaliste en sortie libre et en multijoueur, vraie brume épaisse dans les missions. Changer de bateau marche tout le long des quais et des pontons.",
- "fichier": "cap-martinique-unity-0.19.5.apk",
- "taille": 87891378,
- "sha256": "8b43888e54ccd63ee0aeed377baf998b1e3c145da04a58fdeedb16d8bf17374c"
+ "code": 1906,
+ "version": "0.19.6",
+ "notes": "La lune : la vraie phase du jour, à sa vraie place dans le ciel. Elle éclaire la mer et la côte et se reflète sur l'eau pour te guider la nuit.",
+ "fichier": "cap-martinique-unity-0.19.6.apk",
+ "taille": 87895866,
+ "sha256": "bf23aeba8783c8468d34af175538485794de785f1e7b0a8d985b7b94c80dbc3e"
 }
