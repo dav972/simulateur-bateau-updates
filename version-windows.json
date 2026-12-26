@@ -1,8 +1,8 @@
 {
- "code": 1907,
- "version": "0.19.7",
- "notes": "Pontons éclairés la nuit : petits spots le long du bord, feux orange et bande jaune au bout. La lune éclaire et se reflète sur la mer. Le panneau de la station ne s'affiche qu'à l'arrêt.",
- "fichier": "windows/index-0.19.7.bin",
- "taille": 120903792,
- "sha256": "8638e0c1d9022827fd1cee550cb0ef579f632586adabf1d0834554b2be209f56"
+ "code": 1908,
+ "version": "0.19.8",
+ "notes": "Remorquage : la corde tire sur les deux bateaux selon leur poids, l'eau à bord et leurs moteurs, en avant comme en arrière. Argent entre joueurs. Formation pêcheur pour l'essence détaxée, prix au litre dans les ports. Test de vitesse dans Réglages.",
+ "fichier": "windows/index-0.19.8.bin",
+ "taille": 120916191,
+ "sha256": "28b27c5725c77aafbafc549eb2bbe6ab544d96cd57ca101839c472230a168cfc"
 }
