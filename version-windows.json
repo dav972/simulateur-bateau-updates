@@ -1,8 +1,8 @@
 {
- "code": 1800,
- "version": "0.18.0",
- "notes": "Clavier et souris complets : ZQSD, molette, clic droit, et la lettre de chaque commande sur son bouton. En multijoueur, fais-toi tracter par un autre joueur ou tracte-le.",
- "fichier": "windows/index-0.18.0.bin",
- "taille": 118804111,
- "sha256": "cb6021990d63d06b7e47206257dce3a17c06e569d95dd3cb83adedfec705c7ed"
+ "code": 1801,
+ "version": "0.18.1",
+ "notes": "Semi-rigide et saintoise : l'avant est fermé, on ne voit plus l'eau à travers. Clavier : règle la sensibilité du volant et des gaz dans Réglages, Commandes.",
+ "fichier": "windows/index-0.18.1.bin",
+ "taille": 118812199,
+ "sha256": "b8470e82edcd50d8b9dcd30da3b7a5713926e350bc73eafd1f8c6b4b367f13e5"
 }
