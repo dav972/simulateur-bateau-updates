@@ -1,8 +1,8 @@
 {
- "code": 1908,
- "version": "0.19.8",
- "notes": "Remorquage : la corde tire sur les deux bateaux selon leur poids, l'eau à bord et leurs moteurs, en avant comme en arrière. Argent entre joueurs. Formation pêcheur pour l'essence détaxée, prix au litre dans les ports. Test de vitesse dans Réglages.",
- "fichier": "windows/index-0.19.8.bin",
- "taille": 120916191,
- "sha256": "28b27c5725c77aafbafc549eb2bbe6ab544d96cd57ca101839c472230a168cfc"
+ "code": 2000,
+ "version": "0.20.0",
+ "notes": "Toute la côte de la Martinique en vrai : 235 000 bâtiments, vraies couleurs, quais et pontons à leur place. Port de départ au choix, aussi en ligne. Ton pseudo, en haut à droite. Amendes si une vedette te prend sur le fait. Manette et touches au choix sur ordinateur. Volant : sensibilité réglable. Homme à la mer corrigé, et plus de blocages en navigation.",
+ "fichier": "windows/index-0.20.0.bin",
+ "taille": 133014826,
+ "sha256": "4b1e9afb511557054f61751ae4b0c3c5823daa9681f68e9f54bb89a686e12287"
 }
