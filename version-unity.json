@@ -1,8 +1,8 @@
 {
- "code": 1801,
- "version": "0.18.1",
- "notes": "Semi-rigide et saintoise : l'avant est fermé, on ne voit plus l'eau à travers. En multijoueur, le nom des autres bateaux ne passe plus sur la carte ni sur MESSAGE.",
- "fichier": "cap-martinique-unity-0.18.1.apk",
- "taille": 85763696,
- "sha256": "1f90d09e9f28fe54ee5fa4334db1181241cc954b383f41dc9f52ee8a35478344"
+ "code": 1900,
+ "version": "0.19.0",
+ "notes": "Multijoueur public : touche Jouer et tu te retrouves avec les autres, sans code. Et sur l'accueil, « J'ai un code » pour ajouter de l'argent ou débloquer tes bateaux.",
+ "fichier": "cap-martinique-unity-0.19.0.apk",
+ "taille": 85787704,
+ "sha256": "a706d7b74d7ce3e71f4da44d38389bdee983a097455ef973ecb0857ce7b1917b"
 }
