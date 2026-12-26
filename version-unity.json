@@ -1,8 +1,8 @@
 {
- "code": 1907,
- "version": "0.19.7",
- "notes": "Pontons éclairés la nuit : petits spots le long du bord, feux orange et bande jaune au bout. La lune éclaire et se reflète sur la mer. Le panneau de la station ne s'affiche qu'à l'arrêt.",
- "fichier": "cap-martinique-unity-0.19.7.apk",
- "taille": 87895966,
- "sha256": "2af9f342b8665fbc3863c9124bc2232f20750be119e8d01333fc8145fe9f39b0"
+ "code": 1908,
+ "version": "0.19.8",
+ "notes": "Remorquage : la corde tire sur les deux bateaux selon leur poids, l'eau à bord et leurs moteurs, en avant comme en arrière. Argent entre joueurs. Formation pêcheur pour l'essence détaxée, prix au litre dans les ports. Test de vitesse dans Réglages.",
+ "fichier": "cap-martinique-unity-0.19.8.apk",
+ "taille": 87937110,
+ "sha256": "ed8a1cd3d9142e4a3b88c4fa83bea8834eaa4244b82ee01da94e72c1cd30d4e2"
 }
