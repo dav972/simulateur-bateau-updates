@@ -1,8 +1,8 @@
 {
- "code": 1902,
- "version": "0.19.2",
- "notes": "Multijoueur public : port de départ, heure, météo, vent et vagues au hasard à chaque partie. À faire : les gains de chaque boulot et le prix des poissons sont affichés.",
- "fichier": "cap-martinique-unity-0.19.2.apk",
- "taille": 85790076,
- "sha256": "6d7aba7950fff696643784537d26b60bcdf288f9f6341ee791e0bcf50dc649c9"
+ "code": 1903,
+ "version": "0.19.3",
+ "notes": "Ancre : MONTER et DESCENDRE, tu mets autant de chaîne que tu veux, jusqu'à 100 m. Nouveaux sons : la mer, les vagues qui passent, le ressac près des côtes et l'eau sur la coque selon ta vitesse.",
+ "fichier": "cap-martinique-unity-0.19.3.apk",
+ "taille": 87879402,
+ "sha256": "25779ce6404973afd4c72f98661bc0aae6e09d88a17612a629a150fa9a79adc2"
 }
