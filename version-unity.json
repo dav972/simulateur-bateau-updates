@@ -1,8 +1,8 @@
 {
- "code": 1904,
- "version": "0.19.4",
- "notes": "Au port, change de bateau (station ou ponton), en libre et en multijoueur. ANCRE : monter, descendre, jusqu'à 100 m de chaîne. Bruit de la mer, des vagues et de l'eau sur la coque selon la vitesse.",
- "fichier": "cap-martinique-unity-0.19.4.apk",
- "taille": 87880406,
- "sha256": "a338a3a00f330085d0d9ec1f70debd1f68d086c7de760a9ed1e4f04a27885f91"
+ "code": 1905,
+ "version": "0.19.5",
+ "notes": "Brume refaite : brume de sable réaliste en sortie libre et en multijoueur, vraie brume épaisse dans les missions. Changer de bateau marche tout le long des quais et des pontons.",
+ "fichier": "cap-martinique-unity-0.19.5.apk",
+ "taille": 87891378,
+ "sha256": "8b43888e54ccd63ee0aeed377baf998b1e3c145da04a58fdeedb16d8bf17374c"
 }
