@@ -1,8 +1,8 @@
 {
- "code": 2200,
- "version": "0.22.0",
- "notes": "Image : vrai ciel à nuages en relief, reflets sur l’eau, rayons du soleil et flou de vitesse. Flaps à côté du TRIM : ensemble en COUPLÉES, un par un en SÉPARÉES. Ton argent est affiché partout et protégé contre la triche. Virage trop serré ou vague plus haute que le bord : l’eau entre, puis s’évacue. 20 missions express d’une à deux minutes et boulots 1 À 2 MIN. Tarifs : 70 € par passager, 100 € maximum ; livraisons au poids et à la durée. Gendarmerie : gros semi-rigide à cabine, 3 moteurs de 300.",
- "fichier": "cap-martinique-unity-0.22.0.apk",
- "taille": 104388332,
- "sha256": "22199145dc2d527f35e2fe8b9e76511c9af7971cb97e133e1eabfb8b233033ae"
+ "code": 2210,
+ "version": "0.22.1",
+ "notes": "Sillage refait : remous derrière les moteurs à basse vitesse, vagues en V quand le bateau déjauge. La coque sous l’eau est cachée en marche, et bleutée à l’arrêt. Le bateau se couche dans les virages : l’eau n’entre que si le bord touche la mer. L’eau ne glisse plus sur le côté quand tu vas tout droit. Flaps plus doux. Réglage selon la mer : plate, trim relevé et 10 à 20 % de flaps ; agitée de face, trim bas et 40 à 50 %. Événements : 1 ou 2 par jour, avec une notification.",
+ "fichier": "cap-martinique-unity-0.22.1.apk",
+ "taille": 104400916,
+ "sha256": "96768463cb9934abb2aa83bda65e1f6f00be337356bb2b7b257cec9d4a54a2bc"
 }
