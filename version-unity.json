@@ -1,8 +1,8 @@
 {
- "code": 2210,
- "version": "0.22.1",
- "notes": "Sillage refait : remous derrière les moteurs à basse vitesse, vagues en V quand le bateau déjauge. La coque sous l’eau est cachée en marche, et bleutée à l’arrêt. Le bateau se couche dans les virages : l’eau n’entre que si le bord touche la mer. L’eau ne glisse plus sur le côté quand tu vas tout droit. Flaps plus doux. Réglage selon la mer : plate, trim relevé et 10 à 20 % de flaps ; agitée de face, trim bas et 40 à 50 %. Événements : 1 ou 2 par jour, avec une notification.",
- "fichier": "cap-martinique-unity-0.22.1.apk",
- "taille": 104400916,
- "sha256": "96768463cb9934abb2aa83bda65e1f6f00be337356bb2b7b257cec9d4a54a2bc"
+ "code": 2220,
+ "version": "0.22.2",
+ "notes": "• L'arrière du bateau ne s'enfonce plus autant quand le nez se lève, surtout avec de gros moteurs : la plage arrière reste au-dessus de l'eau.\n• Quand une vague passe derrière, l'eau reste sur la plage arrière et n'entre plus dans le cockpit.\n• Moteur baissé à fond, le nez se lève moins.\n• À FAIRE n'arrête plus le jeu : le bateau garde sa vitesse et tes manettes ne bougent pas.\n• En multijoueur, le menu pause n'arrête plus rien non plus et ne met plus au point mort.",
+ "fichier": "cap-martinique-unity-0.22.2.apk",
+ "taille": 104399728,
+ "sha256": "5f066537ad93776022bf2328a579ddad4e54c21833761324f3865326aa37754c"
 }
