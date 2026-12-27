@@ -1,8 +1,8 @@
 {
- "code": 2100,
- "version": "0.21.0",
- "notes": "Le jeu vit : propositions pendant tes sorties, deux rendez-vous par jour avec des primes, et notifications. Gros boulots jusqu’à 12 passagers, boulots de jour et de nuit. La mer est plus forte côté Atlantique et les cayes cassent la vague. Essence : vraie consommation des moteurs, et le niveau reste en mémoire. Contrôles huit fois plus rares, mais la gendarmerie te poursuit. Multijoueur : mêmes bateaux chez tous, chat vocal, courses improvisées ; il remplace Navigation libre. Poisson à vendre affiché à gauche. Ports corrigés, GPS jusqu’au quai.",
- "fichier": "cap-martinique-unity-0.21.0.apk",
- "taille": 103758384,
- "sha256": "ea6475ef78234c53366826887e58bf61d1cf12d06e130c88874e3c3541746b55"
+ "code": 2200,
+ "version": "0.22.0",
+ "notes": "Image : vrai ciel à nuages en relief, reflets sur l’eau, rayons du soleil et flou de vitesse. Flaps à côté du TRIM : ensemble en COUPLÉES, un par un en SÉPARÉES. Ton argent est affiché partout et protégé contre la triche. Virage trop serré ou vague plus haute que le bord : l’eau entre, puis s’évacue. 20 missions express d’une à deux minutes et boulots 1 À 2 MIN. Tarifs : 70 € par passager, 100 € maximum ; livraisons au poids et à la durée. Gendarmerie : gros semi-rigide à cabine, 3 moteurs de 300.",
+ "fichier": "cap-martinique-unity-0.22.0.apk",
+ "taille": 104388332,
+ "sha256": "22199145dc2d527f35e2fe8b9e76511c9af7971cb97e133e1eabfb8b233033ae"
 }
