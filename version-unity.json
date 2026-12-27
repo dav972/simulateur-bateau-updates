@@ -1,8 +1,8 @@
 {
- "code": 2230,
- "version": "0.22.3",
- "notes": "• Nouveau bouton CARTE, sous la pause : il cache la petite carte pour mieux voir la mer, et la remet quand tu le touches à nouveau. Ton choix est gardé.\n• En multijoueur, MESSAGE et PARLER montent à la place de la carte quand elle est cachée.",
- "fichier": "cap-martinique-unity-0.22.3.apk",
- "taille": 104404136,
- "sha256": "b92ca4ad272024193e1b8c926d90b068bc987f5daffb81c1ba31f2e6a5dc327d"
+ "code": 2240,
+ "version": "0.22.4",
+ "notes": "• Le jeu se lance maintenant aussi dans un navigateur, sans installation, y compris sur iPhone : dav972.github.io/simulateur-bateau-updates\n• On peut jouer à plusieurs entre navigateur, Android, Windows et Mac.\n• Sur PC, les flaps ont leurs touches, écrites sur les boutons : N pour les sortir, J pour les rentrer.",
+ "fichier": "cap-martinique-unity-0.22.4.apk",
+ "taille": 104419842,
+ "sha256": "76bec31eb842b76f224dfceeade064d67f62858b8e49318526bbdbf486edcf9c"
 }
