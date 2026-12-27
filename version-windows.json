@@ -1,8 +1,8 @@
 {
- "code": 2100,
- "version": "0.21.0",
- "notes": "Le jeu vit : propositions pendant tes sorties, deux rendez-vous par jour avec des primes, et notifications. Gros boulots jusqu’à 12 passagers, boulots de jour et de nuit. La mer est plus forte côté Atlantique et les cayes cassent la vague. Essence : vraie consommation des moteurs, et le niveau reste en mémoire. Contrôles huit fois plus rares, mais la gendarmerie te poursuit. Multijoueur : mêmes bateaux chez tous, chat vocal, courses improvisées ; il remplace Navigation libre. Poisson à vendre affiché à gauche. Ports corrigés, GPS jusqu’au quai.",
- "fichier": "windows/index-0.21.0.bin",
- "taille": 133071275,
- "sha256": "0516e9b678b0f6d4bda4ee0d9c7121570e1cca367bb75cd5bcc9fb3b2425d8bf"
+ "code": 2200,
+ "version": "0.22.0",
+ "notes": "Image : vrai ciel à nuages en relief, reflets sur l’eau, rayons du soleil et flou de vitesse. Flaps à côté du TRIM : ensemble en COUPLÉES, un par un en SÉPARÉES. Ton argent est affiché partout et protégé contre la triche. Virage trop serré ou vague plus haute que le bord : l’eau entre, puis s’évacue. 20 missions express d’une à deux minutes et boulots 1 À 2 MIN. Tarifs : 70 € par passager, 100 € maximum ; livraisons au poids et à la durée. Gendarmerie : gros semi-rigide à cabine, 3 moteurs de 300.",
+ "fichier": "windows/index-0.22.0.bin",
+ "taille": 133663968,
+ "sha256": "236f27c09d0497da1db53a6475655246bfb12aeedaaed37c22e1a4bb33593fc4"
 }
