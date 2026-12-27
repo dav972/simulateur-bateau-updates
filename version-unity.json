@@ -1,8 +1,8 @@
 {
- "code": 2220,
- "version": "0.22.2",
- "notes": "• L'arrière du bateau ne s'enfonce plus autant quand le nez se lève, surtout avec de gros moteurs : la plage arrière reste au-dessus de l'eau.\n• Quand une vague passe derrière, l'eau reste sur la plage arrière et n'entre plus dans le cockpit.\n• Moteur baissé à fond, le nez se lève moins.\n• À FAIRE n'arrête plus le jeu : le bateau garde sa vitesse et tes manettes ne bougent pas.\n• En multijoueur, le menu pause n'arrête plus rien non plus et ne met plus au point mort.",
- "fichier": "cap-martinique-unity-0.22.2.apk",
- "taille": 104399728,
- "sha256": "5f066537ad93776022bf2328a579ddad4e54c21833761324f3865326aa37754c"
+ "code": 2230,
+ "version": "0.22.3",
+ "notes": "• Nouveau bouton CARTE, sous la pause : il cache la petite carte pour mieux voir la mer, et la remet quand tu le touches à nouveau. Ton choix est gardé.\n• En multijoueur, MESSAGE et PARLER montent à la place de la carte quand elle est cachée.",
+ "fichier": "cap-martinique-unity-0.22.3.apk",
+ "taille": 104404136,
+ "sha256": "b92ca4ad272024193e1b8c926d90b068bc987f5daffb81c1ba31f2e6a5dc327d"
 }
