@@ -1,8 +1,8 @@
 {
- "code": 2270,
- "version": "0.22.7",
- "notes": "Multijoueur : touche un joueur dans la liste et tu arrives à côté de son bateau, sur Android, Windows, Mac et dans le navigateur. Avec un port de départ choisi, tu ne sors plus de la partie juste après l'avoir rejointe. Si la liaison se coupe (écran éteint, appel, tunnel), la partie revient toute seule. Mer : la côte caraïbe, du Prêcheur à Sainte-Anne, reste sous 1 m sauf vrai mauvais temps. L'Atlantique garde sa houle. Sur iPhone, l'écran reste allumé pendant le jeu.",
- "fichier": "windows/index-0.22.7.bin",
- "taille": 133686518,
- "sha256": "bd4508c620abd67f096909415f22d6c81fb2a7e2ceace9ef8403c6d162e1fff0"
+ "code": 2300,
+ "version": "0.23.0",
+ "notes": "Ta partie te suit sur tous tes appareils : Réglages, Aides, « Ma partie en ligne ». À plusieurs, la partie continue quand l'hôte s'en va, et « Inviter un ami » envoie un lien. Course de la semaine : classement de tous. Bateaux garés dans les vraies zones de mouillage, feu blanc au mât la nuit. Flaps bien plus francs, boutons TRIM et FLAP plus gros. La nuit et après la pluie, le vent tombe et la mer se calme. Android : prochaines mises à jour bien plus légères.",
+ "fichier": "windows/index-0.23.0.bin",
+ "taille": 133700829,
+ "sha256": "64322cdd539fb3d91aa729d4948ee8475221346e398c6c85201627421d5a88c7"
 }
