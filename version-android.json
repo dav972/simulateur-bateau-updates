@@ -1,8 +1,8 @@
 {
- "code": 2600,
- "version": "0.26.0",
- "notes": "Rocher du Diamant refait d'après son vrai relief mesuré à 1 m : falaises, ravins, végétation. Le trafic navigue proprement : routes régulières, virages ronds, règles de barre, moins de zigzags. Les flaps s'achètent, 500 € par bateau, dans la page Bateau. Le 38 pieds en 3 x 400 devient le plus rapide. La maison dans l'eau de Petite Anse est retirée. Codes : 38 pieds et flaps ajoutés.",
- "fichier": "android/index-0.26.0.bin",
- "taille": 108384332,
- "sha256": "0897a16758a5e5ab824a23a7aa2a6c11fe7624a3086f488733e56e28b41fdaf8"
+ "code": 2700,
+ "version": "0.27.0",
+ "notes": "Le temps change pendant la sortie : beau, couvert, pluie, et une mer qui se lève ou se calme, de 0,2 à 2,3 m au large. Toutes les 25 minutes environ, annoncé à l'écran, avec la suite dans la météo de la VHF. À plusieurs, tout le monde a le même temps. Page « Codes, demandes » : trois boutons pour demander des pièces, un bateau ou autre chose sur le site.",
+ "fichier": "android/index-0.27.0.bin",
+ "taille": 108395680,
+ "sha256": "c9c929d6c82914a3c645dd3bd57a5cbbb71fe2d58b82f21dafe816fe8e77a237"
 }
