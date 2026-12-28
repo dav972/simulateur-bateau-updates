@@ -1,8 +1,8 @@
 {
- "code": 2270,
- "version": "0.22.7",
- "notes": "Multijoueur : touche un joueur dans la liste et tu arrives à côté de son bateau, sur Android, Windows, Mac et dans le navigateur. Avec un port de départ choisi, tu ne sors plus de la partie juste après l'avoir rejointe. Si la liaison se coupe (écran éteint, appel, tunnel), la partie revient toute seule. Mer : la côte caraïbe, du Prêcheur à Sainte-Anne, reste sous 1 m sauf vrai mauvais temps. L'Atlantique garde sa houle. Sur iPhone, l'écran reste allumé pendant le jeu.",
- "fichier": "cap-martinique-unity-0.22.7.apk",
- "taille": 104424526,
- "sha256": "145ecdc7fa9f5efe022e0b494393ea7280fb812720bd020c844ee5480d25947e"
+ "code": 2300,
+ "version": "0.23.0",
+ "notes": "Ta partie te suit sur tous tes appareils : Réglages, Aides, « Ma partie en ligne ». À plusieurs, la partie continue quand l'hôte s'en va, et « Inviter un ami » envoie un lien. Course de la semaine : classement de tous. Bateaux garés dans les vraies zones de mouillage, feu blanc au mât la nuit. Flaps bien plus francs, boutons TRIM et FLAP plus gros. La nuit et après la pluie, le vent tombe et la mer se calme. Android : prochaines mises à jour bien plus légères.",
+ "fichier": "cap-martinique-unity-0.23.0.apk",
+ "taille": 104544134,
+ "sha256": "dc3fcb10ad90c52867eecbca4206a64c1b4070e907cf2d7e32403baac1df743b"
 }
