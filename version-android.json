@@ -1,8 +1,8 @@
 {
- "code": 2310,
- "version": "0.23.1",
- "notes": "Ton compte en ligne ne joue plus que sur un seul appareil à la fois. S'il est ouvert sur deux, le second affiche « Ton compte joue sur un autre appareil » : touche « Jouer ici » pour prendre la place, et l'autre s'arrête. « Déconnecter cet appareil » remplace « Ne plus suivre ici » : ta partie reste en ligne avec ton code, et l'appareil repart de zéro.",
- "fichier": "android/index-0.23.1.bin",
- "taille": 104554558,
- "sha256": "f2ff02eba260f86e98de5a7367094e62a86e166a60b7b729361fee9ce46bdc4a"
+ "code": 2400,
+ "version": "0.24.0",
+ "notes": "Bateaux : le 30 pieds se débloque à 50 étoiles puis s'achète 10 000 €, le 38 pieds à 100 étoiles puis 20 000 €. Moteurs propres à chaque bateau : 225 ch à 5 000 €, 400 ch à 10 000 €. Tu gardes ce que tu avais déjà. La Saintoise s'appelle maintenant Yole. Événements : les mêmes pour tous, au même instant partout dans le monde, deux par jour. Essence détaxée : 168 questions niveau capitaine 200, examen de 40 questions. Ports remis à la bonne hauteur, comme au Vauclin.",
+ "fichier": "android/index-0.24.0.bin",
+ "taille": 104581778,
+ "sha256": "2787c377ed2915b622993e822f22608caf489761cbb373c28ba417b3a1492ff7"
 }

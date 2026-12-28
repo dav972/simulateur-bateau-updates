@@ -1,8 +1,8 @@
 {
- "code": 2310,
- "version": "0.23.1",
- "notes": "Ton compte en ligne ne joue plus que sur un seul appareil à la fois. S'il est ouvert sur deux, le second affiche « Ton compte joue sur un autre appareil » : touche « Jouer ici » pour prendre la place, et l'autre s'arrête. « Déconnecter cet appareil » remplace « Ne plus suivre ici » : ta partie reste en ligne avec ton code, et l'appareil repart de zéro.",
- "fichier": "cap-martinique-unity-0.23.1.apk",
- "taille": 104554558,
- "sha256": "1eabac355f52a9dac82d14927ae1e79edd24acea67d9d8b86f9ea37d72611a3a"
+ "code": 2400,
+ "version": "0.24.0",
+ "notes": "Bateaux : le 30 pieds se débloque à 50 étoiles puis s'achète 10 000 €, le 38 pieds à 100 étoiles puis 20 000 €. Moteurs propres à chaque bateau : 225 ch à 5 000 €, 400 ch à 10 000 €. Tu gardes ce que tu avais déjà. La Saintoise s'appelle maintenant Yole. Événements : les mêmes pour tous, au même instant partout dans le monde, deux par jour. Essence détaxée : 168 questions niveau capitaine 200, examen de 40 questions. Ports remis à la bonne hauteur, comme au Vauclin.",
+ "fichier": "cap-martinique-unity-0.24.0.apk",
+ "taille": 104581778,
+ "sha256": "c9314821968d715bdd77b0db68c76e94ae81f7344544c11f85fb1743180f0316"
 }
