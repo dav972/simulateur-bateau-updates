@@ -1,8 +1,8 @@
 {
- "code": 2700,
- "version": "0.27.0",
- "notes": "Le temps change pendant la sortie : beau, couvert, pluie, et une mer qui se lève ou se calme, de 0,2 à 2,3 m au large. Toutes les 25 minutes environ, annoncé à l'écran, avec la suite dans la météo de la VHF. À plusieurs, tout le monde a le même temps. Page « Codes, demandes » : trois boutons pour demander des pièces, un bateau ou autre chose sur le site.",
- "fichier": "windows/index-0.27.0.bin",
- "taille": 137235886,
- "sha256": "9b80594631329e3df166d69b19396064e986b0d29427e986c5f1b3f7180062e4"
+ "code": 2800,
+ "version": "0.28.0",
+ "notes": "Une mission réussie ne revient qu'après 24 h : photos, trajets, livraisons, balades, rondes, remorquages. Chaque demande de pièces ou de bateau est reliée automatiquement à ton compte : le site te reconnaît tout seul, plus de pseudo à taper.",
+ "fichier": "windows/index-0.28.0.bin",
+ "taille": 137237706,
+ "sha256": "606ca1a938ce46a41dfc12ca400987c2da2b70427f9f859ef28a2f583d48f338"
 }
