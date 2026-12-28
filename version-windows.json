@@ -1,8 +1,8 @@
 {
- "code": 2500,
- "version": "0.25.0",
- "notes": "Chocs moins destructeurs, et la bouée des 300 m s'écarte au lieu de casser la coque. Les vedettes de la gendarmerie sont solides. En mer, le jour dure deux fois plus longtemps et la nuit passe 10 % plus vite. Comptes : l'administrateur peut donner ou retirer argent, bateaux et moteurs, et suspendre un tricheur. Pour ça, ton pseudo, ton argent, tes étoiles, tes bateaux et tes heures de jeu sont envoyés à l'éditeur quand tu as internet.",
- "fichier": "windows/index-0.25.0.bin",
- "taille": 133726684,
- "sha256": "e491daf9315be309d6373080bf085fe1e9e85fdfaa2dca206b2b45b241133ed7"
+ "code": 2600,
+ "version": "0.26.0",
+ "notes": "Rocher du Diamant refait d'après son vrai relief mesuré à 1 m : falaises, ravins, végétation. Le trafic navigue proprement : routes régulières, virages ronds, règles de barre, moins de zigzags. Les flaps s'achètent, 500 € par bateau, dans la page Bateau. Le 38 pieds en 3 x 400 devient le plus rapide. La maison dans l'eau de Petite Anse est retirée. Codes : 38 pieds et flaps ajoutés.",
+ "fichier": "windows/index-0.26.0.bin",
+ "taille": 137231258,
+ "sha256": "59110243aa4f93b5ebc43d5bd157512b3f176279805f1955e44b8794de8b8c6e"
 }
