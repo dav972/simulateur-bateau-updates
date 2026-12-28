@@ -1,8 +1,8 @@
 {
- "code": 2240,
- "version": "0.22.4",
- "notes": "• Le jeu se lance maintenant aussi dans un navigateur, sans installation, y compris sur iPhone : dav972.github.io/simulateur-bateau-updates\n• On peut jouer à plusieurs entre navigateur, Android, Windows et Mac.\n• Sur PC, les flaps ont leurs touches, écrites sur les boutons : N pour les sortir, J pour les rentrer.",
- "fichier": "windows/index-0.22.4.bin",
- "taille": 133682973,
- "sha256": "93d319b5343b32891a61b201e4ae7934af75d2089a2e95e7574a4276626149b5"
+ "code": 2270,
+ "version": "0.22.7",
+ "notes": "Multijoueur : touche un joueur dans la liste et tu arrives à côté de son bateau, sur Android, Windows, Mac et dans le navigateur. Avec un port de départ choisi, tu ne sors plus de la partie juste après l'avoir rejointe. Si la liaison se coupe (écran éteint, appel, tunnel), la partie revient toute seule. Mer : la côte caraïbe, du Prêcheur à Sainte-Anne, reste sous 1 m sauf vrai mauvais temps. L'Atlantique garde sa houle. Sur iPhone, l'écran reste allumé pendant le jeu.",
+ "fichier": "windows/index-0.22.7.bin",
+ "taille": 133686518,
+ "sha256": "bd4508c620abd67f096909415f22d6c81fb2a7e2ceace9ef8403c6d162e1fff0"
 }
