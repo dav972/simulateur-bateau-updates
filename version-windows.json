@@ -1,8 +1,8 @@
 {
- "code": 2400,
- "version": "0.24.0",
- "notes": "Bateaux : le 30 pieds se débloque à 50 étoiles puis s'achète 10 000 €, le 38 pieds à 100 étoiles puis 20 000 €. Moteurs propres à chaque bateau : 225 ch à 5 000 €, 400 ch à 10 000 €. Tu gardes ce que tu avais déjà. La Saintoise s'appelle maintenant Yole. Événements : les mêmes pour tous, au même instant partout dans le monde, deux par jour. Essence détaxée : 168 questions niveau capitaine 200, examen de 40 questions. Ports remis à la bonne hauteur, comme au Vauclin.",
- "fichier": "windows/index-0.24.0.bin",
- "taille": 133721093,
- "sha256": "2f9c381e61fe7b72a069da9891a8b96363551fe56a696c52ceaf0c71bbf11364"
+ "code": 2500,
+ "version": "0.25.0",
+ "notes": "Chocs moins destructeurs, et la bouée des 300 m s'écarte au lieu de casser la coque. Les vedettes de la gendarmerie sont solides. En mer, le jour dure deux fois plus longtemps et la nuit passe 10 % plus vite. Comptes : l'administrateur peut donner ou retirer argent, bateaux et moteurs, et suspendre un tricheur. Pour ça, ton pseudo, ton argent, tes étoiles, tes bateaux et tes heures de jeu sont envoyés à l'éditeur quand tu as internet.",
+ "fichier": "windows/index-0.25.0.bin",
+ "taille": 133726684,
+ "sha256": "e491daf9315be309d6373080bf085fe1e9e85fdfaa2dca206b2b45b241133ed7"
 }
