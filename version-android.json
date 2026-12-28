@@ -1,8 +1,8 @@
 {
- "code": 2700,
- "version": "0.27.0",
- "notes": "Le temps change pendant la sortie : beau, couvert, pluie, et une mer qui se lève ou se calme, de 0,2 à 2,3 m au large. Toutes les 25 minutes environ, annoncé à l'écran, avec la suite dans la météo de la VHF. À plusieurs, tout le monde a le même temps. Page « Codes, demandes » : trois boutons pour demander des pièces, un bateau ou autre chose sur le site.",
- "fichier": "android/index-0.27.0.bin",
- "taille": 108395680,
- "sha256": "c9c929d6c82914a3c645dd3bd57a5cbbb71fe2d58b82f21dafe816fe8e77a237"
+ "code": 2800,
+ "version": "0.28.0",
+ "notes": "Une mission réussie ne revient qu'après 24 h : photos, trajets, livraisons, balades, rondes, remorquages. Chaque demande de pièces ou de bateau est reliée automatiquement à ton compte : le site te reconnaît tout seul, plus de pseudo à taper.",
+ "fichier": "android/index-0.28.0.bin",
+ "taille": 108409796,
+ "sha256": "197fd80655c4439169c18f7fc91030fb19ef4cbb9c74cdffba0fb1a66277d4d2"
 }
