@@ -1,8 +1,8 @@
 {
- "code": 2300,
- "version": "0.23.0",
- "notes": "Ta partie te suit sur tous tes appareils : Réglages, Aides, « Ma partie en ligne ». À plusieurs, la partie continue quand l'hôte s'en va, et « Inviter un ami » envoie un lien. Course de la semaine : classement de tous. Bateaux garés dans les vraies zones de mouillage, feu blanc au mât la nuit. Flaps bien plus francs, boutons TRIM et FLAP plus gros. La nuit et après la pluie, le vent tombe et la mer se calme. Android : prochaines mises à jour bien plus légères.",
- "fichier": "cap-martinique-unity-0.23.0.apk",
- "taille": 104544134,
- "sha256": "dc3fcb10ad90c52867eecbca4206a64c1b4070e907cf2d7e32403baac1df743b"
+ "code": 2310,
+ "version": "0.23.1",
+ "notes": "Ton compte en ligne ne joue plus que sur un seul appareil à la fois. S'il est ouvert sur deux, le second affiche « Ton compte joue sur un autre appareil » : touche « Jouer ici » pour prendre la place, et l'autre s'arrête. « Déconnecter cet appareil » remplace « Ne plus suivre ici » : ta partie reste en ligne avec ton code, et l'appareil repart de zéro.",
+ "fichier": "cap-martinique-unity-0.23.1.apk",
+ "taille": 104554558,
+ "sha256": "1eabac355f52a9dac82d14927ae1e79edd24acea67d9d8b86f9ea37d72611a3a"
 }

@@ -1,8 +1,8 @@
 {
- "code": 2300,
- "version": "0.23.0",
- "notes": "Ta partie te suit sur tous tes appareils : Réglages, Aides, « Ma partie en ligne ». À plusieurs, la partie continue quand l'hôte s'en va, et « Inviter un ami » envoie un lien. Course de la semaine : classement de tous. Bateaux garés dans les vraies zones de mouillage, feu blanc au mât la nuit. Flaps bien plus francs, boutons TRIM et FLAP plus gros. La nuit et après la pluie, le vent tombe et la mer se calme. Android : prochaines mises à jour bien plus légères.",
- "fichier": "android/index-0.23.0.bin",
- "taille": 104544134,
- "sha256": "e8e3c214c27542d5bba43f018d1adbf61a3920857f8832ee4fc3fd178ababc09"
+ "code": 2310,
+ "version": "0.23.1",
+ "notes": "Ton compte en ligne ne joue plus que sur un seul appareil à la fois. S'il est ouvert sur deux, le second affiche « Ton compte joue sur un autre appareil » : touche « Jouer ici » pour prendre la place, et l'autre s'arrête. « Déconnecter cet appareil » remplace « Ne plus suivre ici » : ta partie reste en ligne avec ton code, et l'appareil repart de zéro.",
+ "fichier": "android/index-0.23.1.bin",
+ "taille": 104554558,
+ "sha256": "f2ff02eba260f86e98de5a7367094e62a86e166a60b7b729361fee9ce46bdc4a"
 }
