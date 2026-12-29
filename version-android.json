@@ -1,8 +1,8 @@
 {
- "code": 3200,
- "version": "0.32.0",
- "notes": "Démarrage réaliste avec fumée et vibrations, sillage, creux et gerbes refaits, moteur levé qui projette un mur d'eau, l'arrière glisse en premier dans les virages, LED sous la coque avec les feux de navigation, écarts aux portes en course, page Garage expliquée au premier lancement, plus de bruit quand une vague passe sur l'arrière.",
- "fichier": "android/index-0.32.0.bin",
- "taille": 109431184,
- "sha256": "c9a29880f5efe79107504eb8c5dfb1e667f6579e39355c15ee5e7ff295dce390"
+ "code": 3300,
+ "version": "0.33.0",
+ "notes": "Le jeu en français ou en anglais (Réglages, Langue). Alertes et messages à gauche, seule la gendarmerie reste au milieu. Houle moins fréquente côté Atlantique. Lumière bleue à l'arrière : option à 250 € par bateau. Feux de navigation bien rouge et vert. Bien trimé, le bateau consomme moins. Au démarrage, seul le moteur vibre.",
+ "fichier": "android/index-0.33.0.bin",
+ "taille": 109632626,
+ "sha256": "ca92e8c9ffa86ba9adf141bc729e2b5defb212be16e007b219f4c2123a99da29"
 }
