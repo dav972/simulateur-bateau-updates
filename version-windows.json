@@ -1,8 +1,8 @@
 {
- "code": 3100,
- "version": "0.31.0",
- "notes": "Nouveau : 5 histoires en 25 chapitres, grande pêche au large (marlin, thon, dorade, thazard) avec combat à la canne, saison du mois avec couleur à gagner, clubs de joueurs avec caisse et régates, mode expert à part (pannes, cyclone très rare). Garage bien visible à l'accueil. Au port : amarres devant et derrière, un bouton pour s'amarrer ou larguer.",
- "fichier": "windows/index-0.31.0.bin",
- "taille": 140315562,
- "sha256": "d45c82bef80775e401d47170cae664870f386755b0e2cb49b5e145c2c63af2de"
+ "code": 3101,
+ "version": "0.31.1",
+ "notes": "Consommation corrigée : les litres par heure suivent maintenant la position des gaz, plus les tours du moteur. À gaz égaux, un bon trim te fait aller plus vite sans consommer plus.",
+ "fichier": "windows/index-0.31.1.bin",
+ "taille": 140315698,
+ "sha256": "196ae7bc0263d0fc607e82d88d374732ff31fb210e4388d8660b8aa97438bf55"
 }
