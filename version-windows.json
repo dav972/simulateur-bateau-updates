@@ -1,8 +1,8 @@
 {
- "code": 2900,
- "version": "0.29.0",
- "notes": "Le jeu s'appelle maintenant Barreur des Antilles, avec une nouvelle icône et un nouveau logo. Ta partie, ton argent, tes bateaux et tes étoiles ne changent pas. Page Bateau : touche un bateau verrouillé pour le voir, choisir ses moteurs, l'écouter et savoir ce qu'il te manque.",
- "fichier": "windows/index-0.29.0.bin",
- "taille": 137319458,
- "sha256": "17603c48d65edd0583bc5c96ed3cb3fbf32f53e90d7db8bd6eb8dcfb198e75aa"
+ "code": 3000,
+ "version": "0.30.0",
+ "notes": "Formation professionnelle : essence à 0,90 €. Après 10 transports sans elle, contrôles fréquents. Couleurs : 500 € par bateau, celles d'événement se voient avant d'être gagnées. Invite un ami : 1 000 € quand il a joué 1 h. Ancre déjà au fond au départ. 30 pieds sans rambarde. Ports et GPS corrigés : Case-Pilote, Vauclin, Marin, Petite Anse, Grand-Rivière.",
+ "fichier": "windows/index-0.30.0.bin",
+ "taille": 137295072,
+ "sha256": "a8c436a7fcd409998aaab8a9c65571bb338189c3b01561ede47b12180128f0d3"
 }
