@@ -1,8 +1,9 @@
 {
- "code": 3200,
- "version": "0.32.0",
- "notes": "Démarrage réaliste avec fumée et vibrations, sillage, creux et gerbes refaits, moteur levé qui projette un mur d'eau, l'arrière glisse en premier dans les virages, LED sous la coque avec les feux de navigation, écarts aux portes en course, page Garage expliquée au premier lancement, plus de bruit quand une vague passe sur l'arrière.",
- "fichier": "windows/index-0.32.0.bin",
- "taille": 140323790,
- "sha256": "9c8bbb513d4149c94c80d3838ce3abcfca5532627f0a017cd48190fcedf427eb"
+ "notesEn": "The game in French or English (Settings, Language). Alerts and messages on the left, only the gendarmerie stays in the middle. Less swell on the Atlantic side. Blue stern light: a €250 option per boat. Navigation lights properly red and green. Well trimmed, the boat burns less. On starting, only the engine vibrates.",
+ "code": 3300,
+ "version": "0.33.0",
+ "notes": "Le jeu en français ou en anglais (Réglages, Langue). Alertes et messages à gauche, seule la gendarmerie reste au milieu. Houle moins fréquente côté Atlantique. Lumière bleue à l'arrière : option à 250 € par bateau. Feux de navigation bien rouge et vert. Bien trimé, le bateau consomme moins. Au démarrage, seul le moteur vibre.",
+ "fichier": "windows/index-0.33.0.bin",
+ "taille": 140471351,
+ "sha256": "35cd5a320d6f1937d93b2fb9b75492221afb5bfc70f622646120f8175a3d1722"
 }
