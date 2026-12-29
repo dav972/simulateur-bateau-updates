@@ -1,8 +1,8 @@
 {
- "code": 3100,
- "version": "0.31.0",
- "notes": "Nouveau : 5 histoires en 25 chapitres, grande pêche au large (marlin, thon, dorade, thazard) avec combat à la canne, saison du mois avec couleur à gagner, clubs de joueurs avec caisse et régates, mode expert à part (pannes, cyclone très rare). Garage bien visible à l'accueil. Au port : amarres devant et derrière, un bouton pour s'amarrer ou larguer.",
- "fichier": "android/index-0.31.0.bin",
- "taille": 109388168,
- "sha256": "0d3cc889e9e81861c0e3efd5e06a1c30571a4db1851a9e2831e3f564352ea61c"
+ "code": 3101,
+ "version": "0.31.1",
+ "notes": "Consommation corrigée : les litres par heure suivent maintenant la position des gaz, plus les tours du moteur. À gaz égaux, un bon trim te fait aller plus vite sans consommer plus.",
+ "fichier": "android/index-0.31.1.bin",
+ "taille": 109388852,
+ "sha256": "0975cf8176ea4dc00ba59e6f03562e074d2bb3da1eead3fa97a70034a5a8e308"
 }
