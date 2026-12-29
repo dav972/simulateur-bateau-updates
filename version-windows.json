@@ -1,8 +1,8 @@
 {
- "code": 2800,
- "version": "0.28.0",
- "notes": "Une mission réussie ne revient qu'après 24 h : photos, trajets, livraisons, balades, rondes, remorquages. Chaque demande de pièces ou de bateau est reliée automatiquement à ton compte : le site te reconnaît tout seul, plus de pseudo à taper.",
- "fichier": "windows/index-0.28.0.bin",
- "taille": 137237706,
- "sha256": "606ca1a938ce46a41dfc12ca400987c2da2b70427f9f859ef28a2f583d48f338"
+ "code": 2900,
+ "version": "0.29.0",
+ "notes": "Le jeu s'appelle maintenant Barreur des Antilles, avec une nouvelle icône et un nouveau logo. Ta partie, ton argent, tes bateaux et tes étoiles ne changent pas. Page Bateau : touche un bateau verrouillé pour le voir, choisir ses moteurs, l'écouter et savoir ce qu'il te manque.",
+ "fichier": "windows/index-0.29.0.bin",
+ "taille": 137319458,
+ "sha256": "17603c48d65edd0583bc5c96ed3cb3fbf32f53e90d7db8bd6eb8dcfb198e75aa"
 }
