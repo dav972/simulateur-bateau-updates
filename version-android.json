@@ -1,8 +1,8 @@
 {
- "code": 3010,
- "version": "0.30.1",
- "notes": "Contrôles de gendarmerie : au hasard, sans rythme régulier. Après 10 transports de passagers sans formation professionnelle, ils sont un peu plus fréquents en mer, et chaque arrivée au port ajoute 10 % de chances. À Fort-de-France et au Marin : 5 % de plus.",
- "fichier": "android/index-0.30.1.bin",
- "taille": 108025988,
- "sha256": "c28aafe58148c5b1d0d4620a09f2e6a11e82dc457415c47c18ff872c260e6cdd"
+ "code": 3100,
+ "version": "0.31.0",
+ "notes": "Nouveau : 5 histoires en 25 chapitres, grande pêche au large (marlin, thon, dorade, thazard) avec combat à la canne, saison du mois avec couleur à gagner, clubs de joueurs avec caisse et régates, mode expert à part (pannes, cyclone très rare). Garage bien visible à l'accueil. Au port : amarres devant et derrière, un bouton pour s'amarrer ou larguer.",
+ "fichier": "android/index-0.31.0.bin",
+ "taille": 109388168,
+ "sha256": "0d3cc889e9e81861c0e3efd5e06a1c30571a4db1851a9e2831e3f564352ea61c"
 }
