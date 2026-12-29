@@ -4,5 +4,6 @@
  "notes": "Le jeu en français ou en anglais (Réglages, Langue). Alertes et messages à gauche, seule la gendarmerie reste au milieu. Houle moins fréquente côté Atlantique. Lumière bleue à l'arrière : option à 250 € par bateau. Feux de navigation bien rouge et vert. Bien trimé, le bateau consomme moins. Au démarrage, seul le moteur vibre.",
  "fichier": "android/index-0.33.0.bin",
  "taille": 109632626,
- "sha256": "ca92e8c9ffa86ba9adf141bc729e2b5defb212be16e007b219f4c2123a99da29"
+ "sha256": "ca92e8c9ffa86ba9adf141bc729e2b5defb212be16e007b219f4c2123a99da29",
+ "notesEn": "The game in French or English (Settings, Language). Alerts and messages on the left, only the gendarmerie stays in the middle. Less swell on the Atlantic side. Blue stern light: a €250 option per boat. Navigation lights properly red and green. Well trimmed, the boat burns less. On starting, only the engine vibrates."
 }
