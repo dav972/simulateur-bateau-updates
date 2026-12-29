@@ -1,8 +1,8 @@
 {
- "code": 2900,
- "version": "0.29.0",
- "notes": "Le jeu s'appelle maintenant Barreur des Antilles, avec une nouvelle icône et un nouveau logo. Ta partie, ton argent, tes bateaux et tes étoiles ne changent pas. Page Bateau : touche un bateau verrouillé pour le voir, choisir ses moteurs, l'écouter et savoir ce qu'il te manque.",
- "fichier": "android/index-0.29.0.bin",
- "taille": 108040108,
- "sha256": "7496d6bafd62c2dd8d3b0763b2b47a86ab7a17d87a93edbe9c9d1b6b1a3a11b2"
+ "code": 3000,
+ "version": "0.30.0",
+ "notes": "Formation professionnelle : essence à 0,90 €. Après 10 transports sans elle, contrôles fréquents. Couleurs : 500 € par bateau, celles d'événement se voient avant d'être gagnées. Invite un ami : 1 000 € quand il a joué 1 h. Ancre déjà au fond au départ. 30 pieds sans rambarde. Ports et GPS corrigés : Case-Pilote, Vauclin, Marin, Petite Anse, Grand-Rivière.",
+ "fichier": "android/index-0.30.0.bin",
+ "taille": 108026680,
+ "sha256": "1cc271edf80f6f2b5c4c45c48e56f3aa8bee6780cf990f8e0d6c9f28a7d0c321"
 }
