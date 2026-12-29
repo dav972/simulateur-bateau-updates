@@ -1,8 +1,8 @@
 {
- "code": 3101,
- "version": "0.31.1",
- "notes": "Consommation corrigée : les litres par heure suivent maintenant la position des gaz, plus les tours du moteur. À gaz égaux, un bon trim te fait aller plus vite sans consommer plus.",
- "fichier": "windows/index-0.31.1.bin",
- "taille": 140315698,
- "sha256": "196ae7bc0263d0fc607e82d88d374732ff31fb210e4388d8660b8aa97438bf55"
+ "code": 3200,
+ "version": "0.32.0",
+ "notes": "Démarrage réaliste avec fumée et vibrations, sillage, creux et gerbes refaits, moteur levé qui projette un mur d'eau, l'arrière glisse en premier dans les virages, LED sous la coque avec les feux de navigation, écarts aux portes en course, page Garage expliquée au premier lancement, plus de bruit quand une vague passe sur l'arrière.",
+ "fichier": "windows/index-0.32.0.bin",
+ "taille": 140323790,
+ "sha256": "9c8bbb513d4149c94c80d3838ce3abcfca5532627f0a017cd48190fcedf427eb"
 }
