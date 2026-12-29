@@ -1,8 +1,8 @@
 {
- "code": 3101,
- "version": "0.31.1",
- "notes": "Consommation corrigée : les litres par heure suivent maintenant la position des gaz, plus les tours du moteur. À gaz égaux, un bon trim te fait aller plus vite sans consommer plus.",
- "fichier": "android/index-0.31.1.bin",
- "taille": 109388852,
- "sha256": "0975cf8176ea4dc00ba59e6f03562e074d2bb3da1eead3fa97a70034a5a8e308"
+ "code": 3200,
+ "version": "0.32.0",
+ "notes": "Démarrage réaliste avec fumée et vibrations, sillage, creux et gerbes refaits, moteur levé qui projette un mur d'eau, l'arrière glisse en premier dans les virages, LED sous la coque avec les feux de navigation, écarts aux portes en course, page Garage expliquée au premier lancement, plus de bruit quand une vague passe sur l'arrière.",
+ "fichier": "android/index-0.32.0.bin",
+ "taille": 109431184,
+ "sha256": "c9a29880f5efe79107504eb8c5dfb1e667f6579e39355c15ee5e7ff295dce390"
 }
