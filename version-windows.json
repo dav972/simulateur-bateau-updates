@@ -1,9 +1,9 @@
 {
- "notesEn": "The game in French or English (Settings, Language). Alerts and messages on the left, only the gendarmerie stays in the middle. Less swell on the Atlantic side. Blue stern light: a €250 option per boat. Navigation lights properly red and green. Well trimmed, the boat burns less. On starting, only the engine vibrates.",
- "code": 3300,
- "version": "0.33.0",
- "notes": "Le jeu en français ou en anglais (Réglages, Langue). Alertes et messages à gauche, seule la gendarmerie reste au milieu. Houle moins fréquente côté Atlantique. Lumière bleue à l'arrière : option à 250 € par bateau. Feux de navigation bien rouge et vert. Bien trimé, le bateau consomme moins. Au démarrage, seul le moteur vibre.",
- "fichier": "windows/index-0.33.0.bin",
- "taille": 140471351,
- "sha256": "35cd5a320d6f1937d93b2fb9b75492221afb5bfc70f622646120f8175a3d1722"
+ "notesEn": "Sainte-Marie in detail: the sandbar rises from the sea from December to April, with the islet, jetty and canoes. L/h now shows the litres really burned. Far less water shipped. Raised engines can start, with a deeper sound and smoke at the prop. Dolphins offshore between Schoelcher and Le Carbet, whales further out.",
+ "code": 3400,
+ "version": "0.34.0",
+ "notes": "Sainte-Marie arrive en détail : le tombolo sort de l'eau de décembre à avril, avec l'îlet, le ponton et les canots. Les L/h affichés sont les vrais litres brûlés. Bien moins d'eau embarquée. Moteurs relevés : ils démarrent, son plus grave et fumée à l'hélice. Dauphins au large entre Schœlcher et Le Carbet, baleines plus loin.",
+ "fichier": "windows/index-0.34.0.bin",
+ "taille": 140662278,
+ "sha256": "49d4fba2ed1d13745db067b106c35c1af8f19d5e971f55b2c329b04cdd149df1"
 }
