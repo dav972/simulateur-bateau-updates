@@ -1,8 +1,8 @@
 {
- "code": 3000,
- "version": "0.30.0",
- "notes": "Formation professionnelle : essence à 0,90 €. Après 10 transports sans elle, contrôles fréquents. Couleurs : 500 € par bateau, celles d'événement se voient avant d'être gagnées. Invite un ami : 1 000 € quand il a joué 1 h. Ancre déjà au fond au départ. 30 pieds sans rambarde. Ports et GPS corrigés : Case-Pilote, Vauclin, Marin, Petite Anse, Grand-Rivière.",
- "fichier": "android/index-0.30.0.bin",
- "taille": 108026680,
- "sha256": "1cc271edf80f6f2b5c4c45c48e56f3aa8bee6780cf990f8e0d6c9f28a7d0c321"
+ "code": 3010,
+ "version": "0.30.1",
+ "notes": "Contrôles de gendarmerie : au hasard, sans rythme régulier. Après 10 transports de passagers sans formation professionnelle, ils sont un peu plus fréquents en mer, et chaque arrivée au port ajoute 10 % de chances. À Fort-de-France et au Marin : 5 % de plus.",
+ "fichier": "android/index-0.30.1.bin",
+ "taille": 108025988,
+ "sha256": "c28aafe58148c5b1d0d4620a09f2e6a11e82dc457415c47c18ff872c260e6cdd"
 }
