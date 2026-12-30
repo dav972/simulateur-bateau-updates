@@ -1,9 +1,9 @@
 {
- "notesEn": "Fix: when the administrator gives you the race catamaran or the hydroplane, the boat now arrives in your garage. Both boats are also counted in your player record.",
- "code": 3501,
- "version": "0.35.1",
- "notes": "Correction : quand l'administrateur te donne le catamaran de course ou l'hydroplane, le bateau arrive bien dans ton garage. Ces deux bateaux sont aussi comptés dans ta fiche.",
- "fichier": "android/index-0.35.1.bin",
- "taille": 111197939,
- "sha256": "0be165b557a6738a65c71d483a34d1acdf576794da09d62dc10f449575d26571"
+ "notesEn": "The race catamaran and the hydroplane are much bigger: 14.60 m by 5 m and 12 m by 5 m. They turn much tighter without sliding. The hydroplane blows a wall of spray behind it, and the catamaran throws two tall rooster tails. The administrator can also give the engines, trim tabs, stern light and colours of each boat.",
+ "code": 3600,
+ "version": "0.36.0",
+ "notes": "Le catamaran de course et l'hydroplane sont bien plus grands : 14,60 m sur 5 m et 12 m sur 5 m. Ils tournent beaucoup plus sec sans décrocher. L'hydroplane souffle un mur d'écume derrière lui, et le catamaran lance deux grandes gerbes. L'administrateur peut aussi donner les moteurs, les flaps, la lumière arrière et les couleurs de chaque bateau.",
+ "fichier": "android/index-0.36.0.bin",
+ "taille": 111203383,
+ "sha256": "1510cda4d84c7f7951350f5d9a10f128dae783c7ead307258f3f08681309c25e"
 }
