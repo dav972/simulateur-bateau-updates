@@ -1,9 +1,9 @@
 {
- "notesEn": "Sainte-Marie in detail: the sandbar rises from the sea from December to April, with the islet, jetty and canoes. L/h now shows the litres really burned. Far less water shipped. Raised engines can start, with a deeper sound and smoke at the prop. Dolphins offshore between Schoelcher and Le Carbet, whales further out.",
- "code": 3400,
- "version": "0.34.0",
- "notes": "Sainte-Marie arrive en détail : le tombolo sort de l'eau de décembre à avril, avec l'îlet, le ponton et les canots. Les L/h affichés sont les vrais litres brûlés. Bien moins d'eau embarquée. Moteurs relevés : ils démarrent, son plus grave et fumée à l'hélice. Dauphins au large entre Schœlcher et Le Carbet, baleines plus loin.",
- "fichier": "android/index-0.34.0.bin",
- "taille": 109835939,
- "sha256": "297e6b619218f467f53da983633c9a4d608ed080a27fedd9b922d86781229e37"
+ "notesEn": "Voice and written messages now carry up to 2 km. Floating rope only fouls the propeller inside the 300 m zone. Windows: the game starts in full screen, F11 for a window. Towing friends: the \"Tow\" question comes back each time you pass, the GPS leads right to the boat, and the coastguard frees you if you are stuck.",
+ "code": 3420,
+ "version": "0.34.2",
+ "notes": "La voix et les messages écrits portent jusqu'à 2 km. Un bout flottant ne se prend dans l'hélice que dans la bande des 300 m. Windows : le jeu se lance en plein écran, F11 pour repasser en fenêtre. Et le remorquage entre amis : la question « Le tracter » revient à chaque passage, le GPS mène jusqu'au bateau, et le CROSS vient te dégager si tu es bloqué.",
+ "fichier": "android/index-0.34.2.bin",
+ "taille": 109851339,
+ "sha256": "4c6e53baf2f0d9742d09cf8e66a21e63580abe3e36166a7645d85f9408e380e6"
 }
