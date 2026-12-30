@@ -1,9 +1,9 @@
 {
- "notesEn": "Race catamaran and hydroplane: they turn even tighter, but push too hard and the stern slides, then they spin out or barrel-roll. They run flatter, and as soon as the bow lifts the air gets underneath: they blow over backwards, tumble through the air and crash down in a huge splash, upright or upside down.",
- "code": 3601,
- "version": "0.36.1",
- "notes": "Catamaran de course et hydroplane : ils tournent encore plus sec, mais si tu forces trop, l'arrière glisse, puis c'est le tête-à-queue ou les tonneaux. Ils filent plus à plat, et dès que le nez se lève l'air les prend par-dessous : ils partent à la renverse, font plusieurs tours en l'air et retombent dans une grande gerbe, à l'endroit ou à l'envers.",
- "fichier": "windows/index-0.36.1.bin",
+ "notesEn": "Gendarmerie checks are much rarer and truly random: after a check, several real days go by before another one is possible. And if you are stopped, every offence is fined, with the details of each fine.",
+ "code": 3602,
+ "version": "0.36.2",
+ "notes": "Contrôles de la gendarmerie beaucoup plus rares et vraiment au hasard : après un contrôle, plusieurs vrais jours passent avant qu'un autre soit possible. Et si tu es arrêté, chaque infraction est verbalisée, avec le détail des amendes.",
+ "fichier": "windows/index-0.36.2.bin",
  "taille": 142146041,
- "sha256": "5fd1f95e336264a929c9b7c547ff6b40d9f6f33b64bc4b03374ee8a426adf266"
+ "sha256": "fb9d0674897c928e611f7b6bef1c29e1466c70695d278667034c38c2037813df"
 }
