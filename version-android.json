@@ -1,9 +1,9 @@
 {
- "notesEn": "Two race boats in the garage: the 48 ft \"Barreur Oil\" catamaran (1 × 600, 2 × 600 or 2 × 900 hp, optional trim tabs) and the \"Colibri\" jet hydroplane with 3 turbines. No passengers. Careful: too fast and the bow lifts, then the boat flips. Ease off, trim down, lower the tabs. Plus brand-new jet skis in four colours.",
- "code": 3500,
- "version": "0.35.0",
- "notes": "Deux bateaux de course au garage : le catamaran 48 pieds « Barreur Oil » (1 × 600, 2 × 600 ou 2 × 900 ch, flaps en option) et l'hydroplane à réaction « Colibri » avec 3 turbines. Personne d'autre à bord. Attention : trop vite, le nez décolle et le bateau se retourne. Réduis, baisse le trim, sors les flaps. Et des jet-skis tout neufs, en quatre couleurs.",
- "fichier": "android/index-0.35.0.bin",
- "taille": 111198123,
- "sha256": "29b816c4c2b395007d62c0ff44da448f3c7471a2aa868cfbdec9d37d1d739e97"
+ "notesEn": "Fix: when the administrator gives you the race catamaran or the hydroplane, the boat now arrives in your garage. Both boats are also counted in your player record.",
+ "code": 3501,
+ "version": "0.35.1",
+ "notes": "Correction : quand l'administrateur te donne le catamaran de course ou l'hydroplane, le bateau arrive bien dans ton garage. Ces deux bateaux sont aussi comptés dans ta fiche.",
+ "fichier": "android/index-0.35.1.bin",
+ "taille": 111197939,
+ "sha256": "0be165b557a6738a65c71d483a34d1acdf576794da09d62dc10f449575d26571"
 }
