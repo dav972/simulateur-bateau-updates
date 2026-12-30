@@ -1,9 +1,9 @@
 {
- "notesEn": "Voice and written messages now carry up to 2 km. Floating rope only fouls the propeller inside the 300 m zone. Windows: the game starts in full screen, F11 for a window. Towing friends: the \"Tow\" question comes back each time you pass, the GPS leads right to the boat, and the coastguard frees you if you are stuck.",
- "code": 3420,
- "version": "0.34.2",
- "notes": "La voix et les messages écrits portent jusqu'à 2 km. Un bout flottant ne se prend dans l'hélice que dans la bande des 300 m. Windows : le jeu se lance en plein écran, F11 pour repasser en fenêtre. Et le remorquage entre amis : la question « Le tracter » revient à chaque passage, le GPS mène jusqu'au bateau, et le CROSS vient te dégager si tu es bloqué.",
- "fichier": "windows/index-0.34.2.bin",
- "taille": 140668472,
- "sha256": "9f3e79a796315df51e27fa9f4a4c9d638dcc41fe0d4b20069ef15bafea44ee0c"
+ "notesEn": "Two race boats in the garage: the 48 ft \"Barreur Oil\" catamaran (1 × 600, 2 × 600 or 2 × 900 hp, optional trim tabs) and the \"Colibri\" jet hydroplane with 3 turbines. No passengers. Careful: too fast and the bow lifts, then the boat flips. Ease off, trim down, lower the tabs. Plus brand-new jet skis in four colours.",
+ "code": 3500,
+ "version": "0.35.0",
+ "notes": "Deux bateaux de course au garage : le catamaran 48 pieds « Barreur Oil » (1 × 600, 2 × 600 ou 2 × 900 ch, flaps en option) et l'hydroplane à réaction « Colibri » avec 3 turbines. Personne d'autre à bord. Attention : trop vite, le nez décolle et le bateau se retourne. Réduis, baisse le trim, sors les flaps. Et des jet-skis tout neufs, en quatre couleurs.",
+ "fichier": "windows/index-0.35.0.bin",
+ "taille": 142134682,
+ "sha256": "7c647d27580aac50c28437631c36d5ba1ca57ff8d3b5dda52c5698ce55852844"
 }
