@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Barreur des Antilles, simulateur de bateau</title>
+<meta name="description" content="Simulateur de bateau autour de la Martinique, à lancer dans le navigateur. VALENTIN'S APP.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Barreur des Antilles"><meta property="og:title" content="Barreur des Antilles"><meta property="og:description" content="Simulateur de bateau autour de la Martinique, seul ou à plusieurs."><meta property="og:url" content="https://dav972.github.io/simulateur-bateau-updates/"><meta property="og:image" content="https://dav972.github.io/simulateur-bateau-updates/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Barreur"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#04222f">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-180.png"><link rel="apple-touch-icon" href="icone-180.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+html,body{margin:0;height:100%;background:#04222f;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow:hidden;overscroll-behavior:none}
+#jeu{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;background:#04222f;outline:none}
+#ecran{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;text-align:center;background:linear-gradient(#0b5a73,#04222f);overflow:auto}
+#ecran img{width:min(46vh,190px);height:auto;border-radius:22%}
+h1{font-size:22px;margin:0}
+p{margin:0;font-size:15px;line-height:1.4;max-width:560px;color:#d6e6ee}
+button{font-family:inherit;font-weight:600;font-size:19px;color:#fff;background:#1177a3;border:0;border-radius:14px;padding:14px 34px;min-width:220px}
+#appli{color:#ffc238;font-weight:600;font-size:17px;padding:10px 20px}
+#barre{width:min(420px,80vw);height:12px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+#barre i{display:block;height:100%;width:0;background:#ffc238;border-radius:6px}
+#tourne{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#04222f;font-size:20px;text-align:center;padding:24px;z-index:9}
+#plein{border:2px solid #ffc238;border-radius:14px;background:rgba(0,0,0,.28);padding:12px 18px;max-width:560px}
+#plein b{display:block;color:#ffc238;font-size:19px;margin-bottom:4px}
+#plein ol{margin:6px 0 0;padding-left:22px;text-align:left;font-size:16px;line-height:1.5}
+#sans{background:none;color:#d6e6ee;font-weight:500;font-size:15px;padding:6px 16px;text-decoration:underline}
+.pe img{width:min(26vh,120px)}
+@media (max-height:420px){.pe{gap:8px;padding:8px 16px;justify-content:safe center}.pe img{display:none}}
+/* pas pendant l'ouverture : le message du plein écran doit se lire dans les deux sens */
+@media (orientation:portrait) and (pointer:coarse){.enjeu #tourne{display:flex}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<canvas id="jeu" tabindex="0"></canvas>
+<div id="ecran">
+  <img src="icone-180.png" alt="">
+  <h1>Barreur des Antilles</h1>
+  <p id="mot">Version <span id="ver"></span>. Premier lancement : <span id="poids"></span> Mo à télécharger, de préférence en Wi‑Fi.</p>
+  <div id="plein" hidden></div>
+  <button id="go">Jouer</button>
+  <button id="sans" hidden>Jouer sans le plein écran</button>
+  <a id="appli" hidden>Ouvrir dans l'appli Android</a>
+  <div id="barre" hidden><i></i></div>
+  <p id="astuce" hidden></p>
+</div>
+<div id="tourne">Tourne ton téléphone à l'horizontale</div>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); }, F = null, pris = false;
+  // français si le navigateur est en français, sinon anglais
+  var EN = !/^fr/i.test(navigator.language || 'fr'), T_ = function (f, e) { return EN ? e : f; };
+  if (EN) { document.documentElement.lang = 'en'; $('mot').innerHTML = 'Version <span id="ver"></span>. First launch: <span id="poids"></span> MB to download, preferably on Wi‑Fi.'; $('go').textContent = 'Play'; $('sans').textContent = 'Play without full screen'; $('appli').textContent = 'Open in the Android app'; $('tourne').textContent = 'Turn your phone sideways'; }
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1, appli = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  // plein écran, demandé dès l'ouverture. L'iPhone ne le permet pas à un site : là, il faut passer par l'icône sur l'écran d'accueil
+  var R = document.documentElement, entre = R.requestFullscreen || R.webkitRequestFullscreen, peut = !!entre && (document.fullscreenEnabled || document.webkitFullscreenEnabled) && !appli, revenir = false;
+  function estPlein() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function plein() {
+    if (!peut || estPlein()) return; var couche = function () { try { screen.orientation.lock('landscape').catch(function () { }); } catch (e) { } };
+    try { var z = entre.call(R, { navigationUI: 'hide' }); if (z && z.then) z.then(couche, function () { }); else setTimeout(couche, 300); } catch (e) { }
+  }
+  function message(oui) { $('plein').hidden = !oui; $('sans').hidden = !oui || !peut; $('ecran').className = oui ? 'pe' : ''; }
+  if (peut) { $('plein').innerHTML = T_("<b>Mets le jeu en plein écran</b>Tu verras mieux la mer, et les boutons seront à leur place.", "<b>Play in full screen</b>You'll see the sea better, and the buttons will be in the right place."); $('go').textContent = T_('Jouer en plein écran', 'Play in full screen'); message(true); }
+  else if (ios && !appli) { $('plein').innerHTML = T_("<b>Mets le jeu en plein écran</b><ol><li>Touche Partager (s'il n'est pas visible : touche d'abord ···)</li><li>Choisis « Sur l'écran d'accueil »</li><li>Lance le jeu depuis son icône</li></ol>", "<b>Play in full screen</b><ol><li>Tap Share (if you can't see it, tap ··· first)</li><li>Choose \"Add to Home Screen\"</li><li>Start the game from its icon</li></ol>"); $('go').textContent = T_('Jouer quand même ici', 'Play here anyway'); message(true); }
+  // écrire son pseudo ouvre une fenêtre du navigateur, qui fait sortir du plein écran : on y retourne au toucher suivant
+  var saisie = window.prompt; window.prompt = function (a, b) { revenir = revenir || estPlein(); return saisie.call(window, a, b); };
+  ['pointerup', 'touchend', 'keyup'].forEach(function (n) { document.addEventListener(n, function () { if (revenir && !estPlein()) { revenir = false; plein(); } }, true); });
+  // lien d'invitation : ?p=CODE. Le jeu lit l'adresse tout seul et rejoint la partie
+  var inv = (/[?&]p=([6-9BCDFGHJKLMNPQRTW]{6,12})(?![A-Z0-9])/i.exec(location.search) || [])[1]; inv = inv ? inv.toUpperCase() : '';
+  if (inv && /Android/i.test(navigator.userAgent)) { $('appli').hidden = false; $('appli').href = 'intent://partie?p=' + inv + '#Intent;scheme=capmartinique;package=com.dav972.capmartinique.unity;end'; }
+  function dit(s) { $('mot').textContent = s; }
+  function rate(s) { dit(s); $('go').hidden = false; $('go').textContent = T_('Réessayer', 'Try again'); $('barre').hidden = true; pris = false; }
+  // erreur grave en plein jeu : un message clair et un bouton, au lieu de la fenêtre d'Unity
+  var tombe = false;
+  function arret(m) {
+    var q = String(m || ''); if (/ResizeObserver|Script error/i.test(q)) return true; console.error(q); if (tombe) return true; tombe = true;
+    $('barre').hidden = true; $('ecran').hidden = false; document.body.className = ''; $('go').hidden = false; $('go').textContent = T_('Relancer le jeu', 'Restart the game'); $('go').onclick = function () { location.reload(); };
+    dit(/memory|allocation/i.test(q) ? T_("Ton téléphone manque de mémoire. Ferme les autres onglets et applis, puis relance. Ta partie est gardée.", "Your phone is short of memory. Close other tabs and apps, then restart. Your game is saved.") : T_("Le jeu s'est arrêté. Ta partie est gardée.", "The game has stopped. Your game is saved.")); $('astuce').hidden = false; $('astuce').textContent = 'Version ' + (F ? F.version : '') + ' · ' + q.replace(/\s+/g, ' ').slice(0, 160); return true;
+  }
+  function part(x) { $('barre').firstElementChild.style.width = Math.round(Math.min(1, x) * 100) + '%'; }
+  // chaque version a son tiroir : la suivante vide les anciens
+  var tiroir = null, vu = 0;
+  function morceau(nom, taille) {
+    var u = 'Build/' + nom;
+    function lire(r) {
+      if (!r.ok) throw new Error(nom + ' ' + r.status);
+      if (!r.body || !r.body.getReader) return r.arrayBuffer().then(function (b) { vu += b.byteLength; part(vu / F.total * 0.9); return new Uint8Array(b); });
+      var L = r.body.getReader(), T = [], n = 0;
+      return (function suite() { return L.read().then(function (z) { if (z.done) { var o = new Uint8Array(n), k = 0; T.forEach(function (x) { o.set(x, k); k += x.length; }); return o; } T.push(z.value); n += z.value.length; vu += z.value.length; part(vu / F.total * 0.9); return suite(); }); })();
+    }
+    function net(essai) {
+      var avant = vu;
+      return fetch(u).then(lire).then(function (o) { if (o.length !== taille) throw new Error(nom + ' incomplet'); if (tiroir) tiroir.put(u, new Response(o.slice(0))).catch(function () { }); return o; })
+        .catch(function (e) { vu = avant; if (essai < 4) return new Promise(function (ok) { setTimeout(ok, 1500 * essai); }).then(function () { return net(essai + 1); }); throw e; });
+    }
+    return (tiroir ? tiroir.match(u) : Promise.resolve(null)).then(function (r) { return r ? lire(r).then(function (o) { return o.length === taille ? o : net(1); }) : net(1); });
+  }
+  // les morceaux arrivent un par un et sont dépliés aussitôt : la mémoire du téléphone reste basse
+  function fichier(L, type) {
+    var i = 0, d = new DecompressionStream('gzip'), w = d.writable.getWriter(), blob = new Response(d.readable).blob();
+    var ecrit = (function suite() { if (i >= L.length) return w.close(); var m = L[i++]; return morceau(m[0], m[1]).then(function (o) { return w.write(o); }).then(suite); })();
+    return Promise.all([blob, ecrit]).then(function (x) { return URL.createObjectURL(new Blob([x[0]], { type: type })); });
+  }
+  function lancer() {
+    if (pris) return; pris = true; vu = 0; $('go').hidden = true; message(false); $('barre').hidden = false; part(0); dit(T_('Téléchargement du jeu', 'Downloading the game'));
+    if (typeof DecompressionStream === 'undefined' || typeof WebAssembly === 'undefined' || !document.createElement('canvas').getContext('webgl2')) { dit(T_("Ton navigateur est trop ancien pour ce jeu. Il faut iOS 16.4 ou plus récent, ou un Chrome à jour.", "Your browser is too old for this game. You need iOS 16.4 or later, or an up-to-date Chrome.")); $('barre').hidden = true; return; }
+    var pret = window.caches ? caches.keys().then(function (k) { return Promise.all(k.filter(function (x) { return x.indexOf('cap-') === 0 && x !== 'cap-' + F.version; }).map(function (x) { return caches.delete(x); })); }).then(function () { return caches.open('cap-' + F.version); }).then(function (c) { tiroir = c; }).catch(function () { }) : Promise.resolve();
+    try { WebAssembly.promising = undefined; WebAssembly.Suspending = undefined; } catch (e) { }   // même chemin partout que sur iPhone
+    var U = {};
+    pret.then(function () { return fichier(F.code_js, 'text/javascript'); }).then(function (u) { U.js = u; return fichier(F.wasm, 'application/wasm'); }).then(function (u) { U.wasm = u; return fichier(F.data, 'application/octet-stream'); }).then(function (u) {
+      U.data = u; dit(T_('Préparation du jeu', 'Preparing the game')); var s = document.createElement('script'); s.src = 'Build/' + F.chargeur; return new Promise(function (ok, non) { s.onload = ok; s.onerror = function () { non(new Error('chargeur')); }; document.body.appendChild(s); });
+    }).then(function () {
+      return createUnityInstance($('jeu'), { dataUrl: U.data, frameworkUrl: U.js, codeUrl: U.wasm, streamingAssetsUrl: 'StreamingAssets', companyName: "VALENTIN'S APP", productName: 'Cap Martinique' /* invisible : garde les réglages des joueurs */, productVersion: F.version, autoSyncPersistentDataPath: true, devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2.5), showBanner: function (m, t) { console.log(t + ' : ' + m); }, errorHandler: arret }, function (x) { part(0.9 + x * 0.1); });
+    }).then(function (g) {
+      window.jeu = g; $('appli').hidden = true; if (inv) setTimeout(function () { history.replaceState(null, '', location.pathname); }, 30000); for (var k in U) URL.revokeObjectURL(U[k]); $('ecran').hidden = true; document.body.className = 'enjeu'; $('jeu').focus(); eveil();
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () { });
+    }).catch(function (e) { console.error(e); rate(T_('Le jeu ne se lance pas : ', "The game won't start: ") + (e && e.message || e) + T_('. Vérifie ta connexion, puis réessaie.', '. Check your connection, then try again.')); });
+  }
+  $('go').onclick = function () { plein(); lancer(); }; $('sans').onclick = lancer;
+  ['touchmove', 'gesturestart', 'dblclick'].forEach(function (n) { document.addEventListener(n, function (e) { if ($('ecran').hidden) e.preventDefault(); }, { passive: false }); });
+  $('jeu').addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  // l'écran du téléphone ne s'éteint pas pendant le jeu : sinon la partie en ligne se coupe
+  var veille = null, demande = false;
+  function eveil() { if (demande || veille || document.hidden || !$('ecran').hidden || !navigator.wakeLock) return; demande = true; navigator.wakeLock.request('screen').then(function (v) { veille = v; demande = false; v.addEventListener('release', function () { veille = null; }); }).catch(function () { demande = false; }); }
+  ['touchend', 'click', 'keydown'].forEach(function (n) { document.addEventListener(n, eveil, true); }); document.addEventListener('visibilitychange', eveil);
+  fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (f) { F = f; $('ver').textContent = f.version; $('poids').textContent = Math.round(f.total / 1e6); if (inv) { dit(T_('Un ami t\'attend en mer ! Partie ', 'A friend is waiting for you at sea! Game ') + inv + T_('. Premier lancement : ', '. First launch: ') + Math.round(f.total / 1e6) + T_(' Mo à télécharger, de préférence en Wi‑Fi.', ' MB to download, preferably on Wi‑Fi.')); $('go').textContent = peut ? T_('Rejoindre en plein écran', 'Join in full screen') : T_('Rejoindre la partie', 'Join the game'); } if (/[?&]auto/.test(location.search)) lancer(); }).catch(function () { dit(T_('Pas de connexion internet : recharge la page.', 'No internet connection: reload the page.')); $('go').hidden = true; message(false); });
+})();
+</script>
+</body>
+</html>

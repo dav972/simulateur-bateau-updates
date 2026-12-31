@@ -1,0 +1,341 @@
+{
+ "version": "0.37.1",
+ "couleurs": [
+  {
+   "numero": 1,
+   "nom": "Corail",
+   "prix_jeu": 500
+  },
+  {
+   "numero": 2,
+   "nom": "Marine",
+   "prix_jeu": 500
+  },
+  {
+   "numero": 3,
+   "nom": "Turquoise",
+   "prix_jeu": 500
+  },
+  {
+   "numero": 4,
+   "nom": "Gris",
+   "prix_jeu": 500
+  }
+ ],
+ "bateaux": [
+  {
+   "id": "23",
+   "numero": 0,
+   "nom": "23 pieds",
+   "nom_en": null,
+   "longueur": "7 m",
+   "texte": "Légère, passe partout entre les cayes",
+   "moteurs": [
+    {
+     "numero": 0,
+     "nom": "150 ch",
+     "nombre": 1,
+     "chevaux": 150,
+     "detail": "4 cylindres 3,0 L · 206 kg",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    },
+    {
+     "numero": 1,
+     "nom": "225 ch",
+     "nombre": 1,
+     "chevaux": 225,
+     "detail": "V6 3,4 L · 216 kg",
+     "de_serie": false,
+     "etoiles": 30,
+     "prix_jeu": 5000
+    }
+   ],
+   "flaps_jeu": 500,
+   "leds_jeu": 250,
+   "etoiles": 20,
+   "prix_jeu": 0,
+   "depart": false,
+   "passagers": true,
+   "depuis": "0.1",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/23.jpg"
+  },
+  {
+   "id": "30",
+   "numero": 1,
+   "nom": "30 pieds",
+   "nom_en": null,
+   "longueur": "9,10 m",
+   "texte": "Polyvalente, manœuvre avec les deux manettes",
+   "moteurs": [
+    {
+     "numero": 0,
+     "nom": "150 ch",
+     "nombre": 2,
+     "chevaux": 300,
+     "detail": "4 cylindres 3,0 L · 206 kg",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    },
+    {
+     "numero": 1,
+     "nom": "225 ch",
+     "nombre": 2,
+     "chevaux": 450,
+     "detail": "V6 3,4 L · 216 kg",
+     "de_serie": false,
+     "etoiles": 30,
+     "prix_jeu": 5000
+    },
+    {
+     "numero": 2,
+     "nom": "400 ch",
+     "nombre": 2,
+     "chevaux": 800,
+     "detail": "V10 5,7 L · 315 kg",
+     "de_serie": false,
+     "etoiles": 70,
+     "prix_jeu": 10000
+    }
+   ],
+   "flaps_jeu": 500,
+   "leds_jeu": 250,
+   "etoiles": 50,
+   "prix_jeu": 10000,
+   "depart": false,
+   "passagers": true,
+   "depuis": "0.1",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/30.jpg"
+  },
+  {
+   "id": "38",
+   "numero": 2,
+   "nom": "38 pieds",
+   "nom_en": null,
+   "longueur": "11,60 m",
+   "texte": "Lourde, passe bien dans la houle",
+   "moteurs": [
+    {
+     "numero": 1,
+     "nom": "225 ch",
+     "nombre": 3,
+     "chevaux": 675,
+     "detail": "V6 3,4 L · 216 kg",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    },
+    {
+     "numero": 2,
+     "nom": "400 ch",
+     "nombre": 3,
+     "chevaux": 1200,
+     "detail": "V10 5,7 L · 315 kg",
+     "de_serie": false,
+     "etoiles": 70,
+     "prix_jeu": 10000
+    }
+   ],
+   "flaps_jeu": 500,
+   "leds_jeu": 250,
+   "etoiles": 100,
+   "prix_jeu": 20000,
+   "depart": false,
+   "passagers": true,
+   "depuis": "0.1",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/38.jpg"
+  },
+  {
+   "id": "semi",
+   "numero": 3,
+   "nom": "Semi-rigide",
+   "nom_en": "RIB",
+   "longueur": "7 m",
+   "texte": "Boudins gonflés, vif et très stable",
+   "moteurs": [
+    {
+     "numero": 0,
+     "nom": "150 ch",
+     "nombre": 1,
+     "chevaux": 150,
+     "detail": "4 cylindres 3,0 L · 206 kg",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    },
+    {
+     "numero": 1,
+     "nom": "225 ch",
+     "nombre": 1,
+     "chevaux": 225,
+     "detail": "V6 3,4 L · 216 kg",
+     "de_serie": false,
+     "etoiles": 30,
+     "prix_jeu": 5000
+    }
+   ],
+   "flaps_jeu": 500,
+   "leds_jeu": 250,
+   "etoiles": 0,
+   "prix_jeu": 0,
+   "depart": true,
+   "passagers": true,
+   "depuis": "0.1",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/semi.jpg"
+  },
+  {
+   "id": "saintoise",
+   "numero": 4,
+   "nom": "Yole",
+   "nom_en": null,
+   "longueur": "7 m",
+   "texte": "La barque des pêcheurs, étroite et légère",
+   "moteurs": [
+    {
+     "numero": 0,
+     "nom": "150 ch",
+     "nombre": 1,
+     "chevaux": 150,
+     "detail": "4 cylindres 3,0 L · 206 kg",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    }
+   ],
+   "flaps_jeu": 500,
+   "leds_jeu": 250,
+   "etoiles": 10,
+   "prix_jeu": 0,
+   "depart": false,
+   "passagers": true,
+   "depuis": "0.1",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/saintoise.jpg"
+  },
+  {
+   "id": "voilier",
+   "numero": 5,
+   "nom": "Voilier 36 pieds",
+   "nom_en": null,
+   "longueur": "11 m",
+   "texte": "Grand-voile, génois et diesel 40 ch · tirant d'eau 1,90 m",
+   "moteurs": [
+    {
+     "numero": 3,
+     "nom": "Diesel 40 ch",
+     "nombre": 1,
+     "chevaux": 40,
+     "detail": "4 cylindres 2,0 L · 190 kg, sous la descente",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    }
+   ],
+   "flaps_jeu": null,
+   "leds_jeu": 250,
+   "etoiles": 0,
+   "prix_jeu": 0,
+   "depart": true,
+   "passagers": true,
+   "depuis": "0.1",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/voilier.jpg"
+  },
+  {
+   "id": "course",
+   "numero": 6,
+   "nom": "Catamaran 48 pieds",
+   "nom_en": "48 ft catamaran",
+   "longueur": "14,60 m sur 5 m",
+   "texte": "Bateau de course · 1 pilote seul. Très stable, mais trop vite il peut se retourner",
+   "moteurs": [
+    {
+     "numero": 4,
+     "nom": "600 ch",
+     "nombre": 1,
+     "chevaux": 600,
+     "detail": "V8 8,2 L dans la coque · embase au centre",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    },
+    {
+     "numero": 5,
+     "nom": "600 ch",
+     "nombre": 2,
+     "chevaux": 1200,
+     "detail": "V8 8,2 L dans la coque · hélices de surface",
+     "de_serie": false,
+     "etoiles": 0,
+     "prix_jeu": 2000
+    },
+    {
+     "numero": 6,
+     "nom": "900 ch",
+     "nombre": 2,
+     "chevaux": 1800,
+     "detail": "V8 9,0 L à compresseur · hélices de surface",
+     "de_serie": false,
+     "etoiles": 0,
+     "prix_jeu": 10000
+    }
+   ],
+   "flaps_jeu": 500,
+   "leds_jeu": 250,
+   "etoiles": 130,
+   "prix_jeu": 30000,
+   "depart": false,
+   "passagers": false,
+   "depuis": "0.35.0",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/course.jpg"
+  },
+  {
+   "id": "jet",
+   "numero": 7,
+   "nom": "Hydroplane",
+   "nom_en": "Hydroplane",
+   "longueur": "12 m sur 5 m",
+   "texte": "Turbine à réaction · 1 pilote, pas de passagers. Le plus rapide du jeu, sur mer plate seulement",
+   "moteurs": [
+    {
+     "numero": 7,
+     "nom": "Turbine 2 000 ch",
+     "nombre": 1,
+     "chevaux": 2000,
+     "detail": "poussée 8 kN · celle d'un petit avion d'école",
+     "de_serie": true,
+     "etoiles": 0,
+     "prix_jeu": 0
+    },
+    {
+     "numero": 8,
+     "nom": "Turbine 3 500 ch",
+     "nombre": 1,
+     "chevaux": 3500,
+     "detail": "poussée 12 kN",
+     "de_serie": false,
+     "etoiles": 0,
+     "prix_jeu": 8000
+    },
+    {
+     "numero": 9,
+     "nom": "Turbine 6 000 ch",
+     "nombre": 1,
+     "chevaux": 6000,
+     "detail": "poussée 17 kN · celle d'un avion de chasse des années 50",
+     "de_serie": false,
+     "etoiles": 0,
+     "prix_jeu": 20000
+    }
+   ],
+   "flaps_jeu": null,
+   "leds_jeu": 250,
+   "etoiles": 180,
+   "prix_jeu": 60000,
+   "depart": false,
+   "passagers": false,
+   "depuis": "0.35.0",
+   "photo": "https://dav972.github.io/simulateur-bateau-updates/bateaux/jet.jpg"
+  }
+ ]
+}

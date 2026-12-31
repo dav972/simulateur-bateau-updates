@@ -1,0 +1,42 @@
+{
+ "code": 3701,
+ "version": "0.37.1",
+ "notes": "L'écume fait maintenant partie de l'eau : elle suit les vagues, plus de trou derrière le bateau ni de plaque blanche qui flotte. À pleine vitesse, l'eau part du milieu de la coque et s'écarte sur les côtés, avec des gerbes plus fournies. À l'arrêt, les petites vagues butent et clapotent contre la coque. L'arrière s'enfonce moins quand le bateau est lancé.",
+ "code_js": [
+  [
+   "cadre-0.37.1-00.bin",
+   81304
+  ]
+ ],
+ "wasm": [
+  [
+   "moteur-0.37.1-00.bin",
+   8087636
+  ]
+ ],
+ "data": [
+  [
+   "monde-0.37.1-00.bin",
+   20971520
+  ],
+  [
+   "monde-0.37.1-01.bin",
+   20971520
+  ],
+  [
+   "monde-0.37.1-02.bin",
+   20971520
+  ],
+  [
+   "monde-0.37.1-03.bin",
+   20971520
+  ],
+  [
+   "monde-0.37.1-04.bin",
+   1968857
+  ]
+ ],
+ "chargeur": "chargeur-0.37.1.js",
+ "notesEn": "Foam is now part of the water: it follows the waves, with no more hole behind the boat or floating white slab. At full speed the water leaves from the middle of the hull and spreads to the sides, with fuller spray. At rest, small waves bump and lap against the hull. The stern sinks less once the boat is up to speed.",
+ "total": 94023877
+}
