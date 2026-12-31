@@ -1,9 +1,9 @@
 {
- "notesEn": "Gendarmerie checks are much rarer and truly random: after a check, several real days go by before another one is possible. And if you are stopped, every offence is fined, with the details of each fine.",
- "code": 3602,
- "version": "0.36.2",
- "notes": "Contrôles de la gendarmerie beaucoup plus rares et vraiment au hasard : après un contrôle, plusieurs vrais jours passent avant qu'un autre soit possible. Et si tu es arrêté, chaque infraction est verbalisée, avec le détail des amendes.",
- "fichier": "windows/index-0.36.2.bin",
- "taille": 142148746,
- "sha256": "9da5bf5b3cc6734e9af24d17fd7fd110439ca04a25b99d23b025d1dcd7f2087c"
+ "notesEn": "Water and boats: on top of the sea's waves, every boat now pushes the water with its weight. At low speed it rises at the bow and dips along the hull; at full speed the bow lifts clear and the water only leaves from the rear sides and behind. The waves carry on after the boat has passed, even in turns. Water laps against and wets the hull, and at night the boat is reflected and blocks the glint of the moon.",
+ "code": 3700,
+ "version": "0.37.0",
+ "notes": "L'eau et les bateaux : en plus des vagues de la mer, chaque bateau pousse maintenant l'eau avec son poids. Au ralenti, elle monte à l'étrave et se creuse le long de la coque ; à pleine vitesse, l'avant sort de l'eau et elle ne part que sur les côtés arrière et derrière. Les vagues continuent après le passage, même en virage. L'eau clapote et mouille la coque, et de nuit le bateau se reflète et cache l'éclat de la lune.",
+ "fichier": "windows/index-0.37.0.bin",
+ "taille": 142157129,
+ "sha256": "d96e4d6d4743d178766e4f19cf3eade6a0bb151c5cc6cfb33e5ea80b636a5029"
 }
