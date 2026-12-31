@@ -1,0 +1,20 @@
+{
+ "android": {
+  "version": "0.37.1",
+  "taille": 111304555,
+  "sha256": "8b2025639f8645151baa6e1aa94102b148b0e462f7109d695c4af2e1a7a9574b",
+  "morceaux": [
+   "android-0.37.1-0.bin",
+   "android-0.37.1-1.bin"
+  ]
+ },
+ "mac": {
+  "version": "0.37.1",
+  "taille": 152605012,
+  "sha256": "6cf36241090cf8b1028f7c959dec6251682454ba45bf34e445cee8c2961987e6",
+  "morceaux": [
+   "mac-0.37.1-0.bin",
+   "mac-0.37.1-1.bin"
+  ]
+ }
+}
